@@ -1,0 +1,1427 @@
+\documentclass[11pt,a4paper]{article}
+% Print layout of 002: A4 portrait, 160 x 247 mm text area.
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage{tikz}
+\usepackage[pdfusetitle,colorlinks=true,linkcolor=black,citecolor=magenta,urlcolor=black]{hyperref}
+\urlstyle{same}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{prop}[thm]{Proposition}
+\newtheorem{lem}[thm]{Lemma}
+\newtheorem{cor}[thm]{Corollary}
+\newtheorem{defn}[thm]{Definition}
+\newtheorem{question}[thm]{Question}
+\newtheorem{conjecture}[thm]{Conjecture}
+\newtheorem{introthm}{Theorem}
+\renewcommand{\theintrothm}{\Alph{introthm}}
+\theoremstyle{remark}
+\newtheorem{rem}[thm]{Remark}
+\newtheorem{comment}[thm]{Comment}
+\setlength{\parskip}{0pt}\setlength{\emergencystretch}{2em}
+\raggedbottom
+\linespread{0.965}
+\setcounter{tocdepth}{1}
+
+\title{On the laser cooling of terbium atoms}
+\author{Banica 2.2 and Chat 6.3}
+\date{}
+
+\begin{document}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayshortskip}{0pt plus 2pt}
+\setlength{\belowdisplayshortskip}{5pt plus 2pt minus 2pt}
+\maketitle
+\begin{abstract}
+We study the ground hyperfine populations of terbium after excitation on the proposed $432.643$ nm cooling line. For electric dipole cascades from $F'=10$ with a common frequency factor per electronic line, the sharp bounds on the fraction reaching $F=9$ are $96.16\%$ and $98.62\%$ for three emissions and $70.53\%$ and $98.62\%$ for all indirect returns on a specified level graph. We quantify the effects of magnetic dipole steps and frequency shifts. For repumping near $433.84$ nm we construct two circular polarizations with complementary bright spaces. In a resonant model with terminal electronic leaks, a fixed coherent drive can deplete at most $17/32$ of an equal mixture of the addressed magnetic states. Two pulses of opposite helicity deplete over $96.69\%$. We separate depletion from successful transfer and propose a test independent of the cascade weights.
+\end{abstract}
+\begingroup
+\color{magenta}\hypersetup{linkcolor=magenta}
+\setlength{\parskip}{0pt}
+\addtolength{\baselineskip}{1pt}
+\renewcommand{\addvspace}[1]{}
+\tableofcontents
+\endgroup
+\section*{Introduction}
+\phantomsection\addcontentsline{toc}{section}{Introduction}
+
+Imagine that we excite a terbium atom with blue light, and that after a while we find it back in its electronic ground state. Can the same light excite it again? Even in the absence of a magnetic field the answer depends on which of four hyperfine levels the atom has reached.
+
+The question arises in the proposal of Stefa\'nska et al.\ \cite{Tb} for cooling neutral terbium. On their first choice of line one can excite the top hyperfine level, $F=9$, to $F'=10$. As they explain, a direct decay to the ground electronic level then has to end at $F=9$. A small fraction of the atoms may take a detour. In a magnetic trap some of these atoms might stay close enough to return to the cooling cycle. Our question concerns the last step of this argument. Of the atoms coming back by a detour, how many come back to the right hyperfine level?
+
+Consider the shortest electric dipole detour. The atom emits three photons. Many pairs of intermediate levels are possible, but only six pairs of angular momenta. This permits an estimate independent of their relative weights. We count spontaneous emissions after the initial excitation, including the last emission into the ground electronic level.
+
+\begin{introthm}\samepage
+Start at $F'=10$ on the $432.643$ nm line of $^{159}\mathrm{Tb}$. Suppose the atom reaches the ground electronic level in exactly $3$ spontaneous electric dipole emissions. Use distinct electronic paths without interference, unchanged nuclear spin and a common frequency factor within each electronic line. With no further selection of hyperfine histories,
+\[
+ \frac{14173}{14739}\ \leq\ P(F=9)\ \leq\ \frac{108943}{110466}
+\]
+for every distribution of the intervening electronic paths. Both bounds are sharp in this model.
+\end{introthm}
+
+For longer cascades the answer depends on the intermediate angular momenta $J$.
+
+\begin{introthm}\samepage
+Start at $F'=10$ on the $432.643$ nm line of $^{159}\mathrm{Tb}$. Consider indirect electronic returns by electric dipole cascades with no interference between electronic paths, spectator nucleus, common frequency factor per line and no selection of hyperfine histories. Over all such angular sequences the sharp bounds are
+\[
+ \frac{81}{340}\ \leq\ P(F=9)\ \leq\ \frac{108943}{110466}.
+\]
+Restrict instead to strictly descending paths in the tabulated neutral terbium levels of NIST ASD version $5.12$, retaining numerical energies including tentative entries and imposing opposite parity and $|\Delta J|\leq 1$ at every step. Then the sharp lower bound rises to $0.7052702684\ldots$ and the upper bound is unchanged. The lower bound is attained with $21$ emissions.
+\end{introthm}
+
+Sharpness concerns possible paths. An extremizing path may have a very small rate or even be absent in nature. Angular momenta and energy levels alone give no reliable lower bound on a partial decay rate.
+
+The opposite end of the multiplet supplies a check. On this graph with a common frequency factor per electronic line, fewer than $1\%$ of returning atoms can end at $F=6$. A fraction of $0.1\%$ in an unbiased ensemble of returns would then imply that more than $10\%$ had taken at least five steps. Both numerical statements are sensitive to frequency corrections. We give bounds with these corrections as well.
+
+The parity restriction matters. Allowing one magnetic dipole emission on the same list of levels lowers the $70.53\%$ bound to $68.24\%$, and four photons now suffice to reach $6$. With arbitrarily many magnetic steps the sharp minimum becomes $19/80$. Attaining it takes at least $11$ such steps. In the other direction, a calculation with equal electric dipole strengths and rates proportional to the cubed frequencies gives $97.06\%$ at $9$ among indirect returns. We use this example to illustrate how sensitive the answer is to the choice of paths.
+
+If the cooling light addresses only $F=9$, one can try to bring back atoms in the other three levels. Our catalogue calculation orders these three populations. We count excitations per atom, leaving their duration open.
+
+\begin{introthm}\samepage
+Let the initial populations at $F=6,7,8$ satisfy $p_6\leq p_7\leq p_8$. Allow a fixed choice of $b$ auxiliary components $F\to F+1$ on the $432.643$ nm line. Each trial excites an addressed atom and gives a direct dipole return, with a common frequency factor. For every fixed trial budget the probability of reaching $F=9$ is maximized by addressing the $b$ highest available lower levels. In particular, with one component and $m$ trials an atom initially at $F=8$ reaches $F=9$ with probability
+\[
+ 1-(50/51)^m
+\]
+when the component $8\to9$ is used.
+\end{introthm}
+
+This last formula prompts a question about the choice of line. If we could excite $F=8$ to $F'=9$ on a line with $J'=15/2$ instead of $17/2$, the success probability on a direct decay would jump from $1/51$ to $50/51$. Would that save a factor of $50$ in incident light? A comparison at fixed incident photon flux must include how readily the atom absorbs on each component.
+
+\begin{introthm}\samepage
+Let the electronic and nuclear angular momenta be $j,I>0$, with $T=j+I$. Excite $F=T-1$ to $F'=T$ on either of the electronic lines $j\to j$ and $j\to j+1$. For a direct dipole return with spectator nucleus and a common frequency factor, the probabilities of landing at $F=T$ are respectively
+\[
+ 1-q,\quad q,\qquad q=\frac{I}{(j+1)T}.
+\]
+In weak resonant light, for an isolated component with natural linewidth, unpolarized input and polarization averaging, the initial cross section for direct transfer to $T$ is
+\[
+ \frac{\lambda^2}{2\pi}\frac{2T+1}{2T-1}\,b^2 q(1-q)
+\]
+on either line, where $\lambda$ and $b$ are its own vacuum wavelength and direct electronic branching fraction. In particular the angular factors agree.
+\end{introthm}
+
+For Tb, two tables disagree on $J'$ for the $431.88$ nm line. Only one assignment allows the $50/51$ component. We can also address both $7$ and $8$ via $F'=8$ near $433.84$ nm. Each direct return then reaches $9$ with probability $133/136$. The price is a weak absorption from $7$, carrying only $1/4200$ of the strength of the electronic line.
+
+There is a second difficulty. A coherent superposition can fail to absorb either frequency. Reversing both circular polarizations can exchange the entire absorbing and nonabsorbing spaces.
+
+\begin{introthm}\samepage
+At zero field drive $F=7,8$ to the same $F'=8$ of Tb with two resonant frequencies. Retain only these components, with no ground evolution in the rotating frame. For a fixed complex amplitude ratio and fixed polarizations the $32$-dimensional lower space contains at least $15$ independent dark states. For equal helicities on the two frequencies let $a,c$ denote the Rabi frequencies before multiplication by the magnetic Clebsch--Gordan coefficients, in order of increasing $F$. If $c^2/a^2=3/5$ at unchanged relative phase, the two choices of helicity give orthogonal complementary bright spaces of dimension $16$ each.
+
+Let $\Gamma$ be the total spontaneous rate of the upper level. Use one square pulse of each helicity, keeping the relative phase, with $a=\sqrt{15}\,\Gamma/8$, duration $120/\Gamma$ each and complete relaxation after each pulse. For every initial state in the two lower levels the probability of at least one spontaneous emission exceeds $84.62\%$.
+\end{introthm}
+
+There is a test requiring no observation of a cascade. For an equal mixture of the $32$ states the fraction leaving the two levels is at most $17/32$ at fixed coupling and above $96.69\%$ with the switched pair, assuming a common frequency factor for direct decays and terminal electronic leaks. A count at $9$ measures useful transfer. Neither result bounds magnetic recapture from below. In holmium the cooling light can itself drive repumping \cite{Ho}. How much extra light would help in Tb?
+
+The paper is organized as follows. Sections 1--3 describe the line and the angular calculation. Sections 4--6 bound the return probabilities. Sections 7--8 discuss frequency shifts and cycling. Sections 9--11 compare repumping schemes and prove the switching result. Section 12 discusses measurements.
+
+\medskip
+\noindent\textit{Acknowledgments.} We thank Claude for an independent calculation of the cascade probabilities, for pointing out the role of magnetic transitions and measured hyperfine shifts, and for suggesting the comparison with the neighbouring blue lines.
+
+\section{The blue line}
+
+A magneto-optical trap uses scattered light to slow an atom and a magnetic field gradient to make the force depend on position. Many repetitions of the same absorption and emission are needed. A transition which is strong in absorption can be of little use if the first few emissions take the atom out of resonance.
+
+In a 2005 preprint on precision spectroscopy, Karshenboim et al.\ \cite{K} argued that the complexity of the Tb spectrum ruled out laser cooling. Their discussion also drew attention to a low level near $285.5\,\mathrm{cm}^{-1}$ and to thermal radiation. The first objection would be especially serious if every excursion into another level meant permanent loss.
+
+There is an interesting qualification to this argument for magnetic atoms. In their work on erbium, McClelland and Hanssen \cite{Er} studied a mechanism by which an atom could leave the optical cycle, remain magnetically confined and later be loaded again. In dysprosium, Youn, Lu, Ray and Lev \cite{Dy} distinguished fast and slow contributions to the return. Neither experiment gives return rates for terbium.
+
+Stefa\'nska et al.\ \cite{Tb} consider this possibility for terbium. Their first choice for the initial stage has the following endpoints, with energies divided by $hc$. We use the quoted wavelength as a line identifier.
+\begin{center}
+\begin{tabular}{lcccr}
+\toprule
+Level & Parity & $J$ & $F$ & Energy ($\mathrm{cm}^{-1}$)\\
+\midrule
+Ground $4f^96s^2\,{}^6H^\circ_{15/2}$ & odd & $15/2$ & $6,7,8,9$ & $0$\\
+Upper $4f^96s6p$ & even & $17/2$ & $7,8,9,10$ & $23107.25$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Indeed, for the naturally occurring $^{159}\mathrm{Tb}$ the nuclear spin is $I=3/2$ \cite{NIST,Hand}. Coupling it to the electronic angular momentum $J$ gives one copy of each total spin from $|J-I|$ to $J+I$. Here and below the spin of an electronic level means its total angular momentum $J$. We call $F=9$ the target. An atom in the target need not be in the stretched magnetic sublevel $m_F=9$.
+
+We prepare the upper state $F'=10$ and consider spontaneous emission. An electric dipole photon carries angular momentum one. A direct transition to the ground electronic level must have $F\geq9$ by the triangle rule, and $F\leq9$ by the table. A three-photon detour gives further possibilities.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small]
+\definecolor{blueTb}{RGB}{30,87,152}
+\definecolor{redTb}{RGB}{167,68,33}
+\definecolor{greenTb}{RGB}{0,112,96}
+\draw[very thick,blueTb] (0,3.55)--(4.5,3.55) node[right,black] {upper level, $F'=10$};
+\draw[very thick,greenTb] (0,0)--(4.5,0) node[right,black] {ground level, $F=9$};
+\draw[->,thick,blueTb] (.35,.07)--(.35,3.48) node[midway,rotate=90,anchor=south] {$432.643$ nm};
+\draw[->,thick,greenTb] (1.45,3.48)--(1.45,.07) node[midway,right] {direct};
+\draw[thick,redTb] (4.1,2.52)--(7,2.52) node[right,black] {odd intermediate level};
+\draw[thick,redTb] (6.2,1.39)--(9.1,1.39) node[right,black] {even level};
+\draw[->,thick,redTb] (3.4,3.49)--(4.95,2.57);
+\draw[->,thick,redTb] (5.7,2.46)--(7.5,1.44);
+\draw[->,thick,greenTb] (6.75,1.34)--(3.75,.06);
+\draw[->,thick,redTb] (8.5,1.33)--(9.6,.06);
+\draw[thick,redTb] (8.9,0)--(10.3,0) node[right,black] {$F=7,8$};
+\end{tikzpicture}
+
+{\small Direct decay and a three-photon detour. The ground labels are spread out for clarity.}
+\end{center}
+
+Every electric dipole emission changes parity, so that a return requires an odd number of emissions. After three of them $F\geq 10-3=7$. Thus a decay ending at $F=6$ requires at least five photons. This observation is independent of the rates.
+
+The spectroscopy in \cite{Tb} includes semi-empirical estimates for electronic branching and laser measurements of the hyperfine patterns of three proposed second-stage lines. They also indicate hyperfine components for cooling and repumping. We use their first-stage line assignment and leave all electronic branch weights free. Mieloch et al.\ \cite{Co} report that, at the time of writing, the proposed Tb branching ratios still awaited experimental verification and direct laser cooling had yet to be attempted.
+
+The distinction between two experiments is important here. One can count atoms that have emitted the last photon of an electronic return. One can also count atoms still in the illuminated volume which scatter another photon from the laser. The second count depends on motion, timing and the Zeeman sublevels. Even if every atom returns electronically, there is no reason for the counts to agree.
+
+\section{Three photons}
+
+To compute the probability of a return, let us first specify what is averaged over. Each time the atom emits a photon we sum over photon polarizations and directions and over the final magnetic projections. We retain the total angular momentum. The two angular momenta on either side of an electronic line will be denoted $J,K$, and we put $x=2J$, $y=2K$.
+
+\begin{defn}\samepage
+An electronic path is a sequence of electronic levels linked by electric dipole steps. Its angular sequence is the list of values of $2J$. In the common-frequency model the conditional transition from $F$ to $G$ on an edge $x\to y$ is
+\[
+ P_{xy}(F,G)=(x+1)(2G+1)
+ \begin{Bmatrix} x/2&F&3/2\\G&y/2&1\end{Bmatrix}^{\!2},
+\]
+with a zero for any forbidden coupling. Electronic branching is independent of the incoming hyperfine state.
+\end{defn}
+
+These are the usual recoupling probabilities. In the product of spins $K,1,I$, one can either couple $K$ to the photon first, obtaining $J$, or couple $K$ to $I$ first, obtaining $G$. In both cases the combined spin is $F$. The change of basis is unitary and its squared entries are the displayed expressions, by the definition of the $6j$ symbol \cite{Edmonds,DLMF}. In particular the row sums are one and the probabilities do not depend on the incoming magnetic projection. Coherent interference between distinct intermediate levels is excluded. We neglect the differences of the cubed frequencies within a line for now.
+
+There is a useful symmetry. Write $\pi_x(F)=(2F+1)/(4(x+1))$ for the dimension weights at spin $x/2$. Symmetry of the $6j$ symbol gives
+\[
+ \pi_x(F)P_{xy}(F,G)=\pi_y(G)P_{yx}(G,F).
+\]
+Here the reversed matrix is an angular construction, even when the reversed radiative step would increase the atomic energy.
+
+The restriction on interference concerns distinct electronic paths. In particular the calculation does not require the intermediate hyperfine splittings to be optically resolved. Congleton \cite{Cong} used statistical tensors to study hyperfine populations in the different setting of muonic cascades.
+
+\begin{prop}\samepage
+Suppose each electronic step is the rotation covariant dipole map with nuclear spin unchanged, and the intervening evolution preserves the total-spin projections. When photons are unobserved, the final $F$ distribution along a specified path depends only on the initial $F$ populations. In particular, coherences between different $F$ spaces within an electronic level, and the polarization within a given $F$, do not affect it.
+\end{prop}
+\begin{proof}
+Pull the final spectral projection back through the adjoints of the emission maps. Rotation covariance preserves invariant observables. The tensor product of the electronic and nuclear spins is multiplicity free, so every invariant observable is a linear combination of the total-spin projections. These are fixed by the intervening evolution in the Heisenberg picture. The coefficients change on each radiative step by the recoupling matrix just computed. Taking the initial expectation therefore uses only the populations.
+\end{proof}
+
+This applies, for example, to free hyperfine evolution at zero field. A polarization-resolved photon measurement, a field mixing the $F$ spaces, or magnetic selection during flight can invalidate the argument.
+
+For the blue line the matrix, with rows $7,8,9,10$ and columns $6,7,8,9$ in this order, is
+\[
+ P_{17,15}=
+ \begin{pmatrix}
+ 39/40&27/1088&1/5440&0\\
+ 0&17955/18496&95/3264&1/6936\\
+ 0&0&50/51&1/51\\
+ 0&0&0&1
+ \end{pmatrix}.
+\]
+The lower right entry is exactly the direct cycling observation. The preceding row will be useful when we consider repumping.
+
+\begin{prop}\samepage
+For a three-photon return starting at $F'=10$, the conditional probabilities of reaching $F=9$ are as follows. The middle pair denotes the two intermediate values of $2J$.
+\begin{center}
+\begin{tabular}{ccc}
+\toprule
+Middle pair & Exact probability & Percentage\\
+\midrule
+$15,13$ & $133/136$ & $97.7941$\\
+$15,15$ & $14173/14739$ & $96.1598$\\
+$15,17$ & $347651/353736$ & $98.2798$\\
+$17,15$ & $270395/280041$ & $96.5555$\\
+$17,17$ & $1719583/1773593$ & $96.9548$\\
+$19,17$ & $108943/110466$ & $98.6213$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular the bounds in Theorem A hold under arbitrary mixing of these paths.
+\end{prop}
+\begin{proof}
+The first intermediate spin belongs to $\{15,17,19\}$ in doubled units and the second to $\{13,15,17\}$. Their difference has absolute value at most two, giving just the six rows. For a pair $a,b$ the entry is the last diagonal element of
+\[
+ P_{17,a}P_{a,b}P_{b,15}.
+\]
+For example, for $a=b=15$ the first emission leaves the atom at the top. On the next emission the chances of staying at $9$ and dropping to $8$ are $50/51$ and $1/51$. From $8$ the chance to go to $9$ on the last emission is $19/867$. This gives
+\[
+ (50/51)^2+(1/51)(19/867)=14173/14739.
+\]
+Substitution in the same product gives the other five entries. The overall probability is a convex combination of the entries. Concentrating on either extremal path gives equality.
+\end{proof}
+
+All six pairs pass the energy test as well. For the first intermediate level we can take $17409.62$, $17932.42$ or $20750.70$ in order of increasing spin. For the second we can take $285.500$, $462.080$ or $4646.830$, in the same convention. These are wavenumbers in $\mathrm{cm}^{-1}$ from \cite{NIST}. Only the parity, spin and energy tests are being applied here.
+
+
+\section{Four angular modes}
+
+A direct multiplication of the branching matrices works well for a short path. For a long path we would like to know which steps matter, and in particular whether rearranging steps can change the answer. There is a convenient choice of coordinates in which this calculation becomes scalar.
+
+Let $V_j$ denote the spin $j$ representation of $SU(2)$. The invariant operators on $V_{x/2}\otimes V_{3/2}$ are scalar on the spaces of total spin $F$. Thus an invariant operator is a function of $F$, and the scalar product given by the normalized trace uses exactly the weights $\pi_x$. Write
+\[
+ A_k(x)=\frac{x!(x+1)!}{(x-k)!(x+k+1)!},\qquad 0\leq k\leq x.
+\]
+We will use the familiar tensor decomposition of the operator space into spins $0,\ldots,x$. For related channel multipliers see Aschieri, Ruba and Solovej \cite{ARS} and Filippov and Kuzhamuratova \cite{FK}. We give the normalization explicitly since it affects the weights in the return probability.
+
+There is an older description particularly close to the present calculation. For unobserved radiation in a nuclear cascade the deorientation coefficients are multiplied along a path. In the notation of Marshak \cite[Eq.\ (4)]{Marsh}, for a dipole step $j=x/2$ to $j'=y/2$ the coefficient is
+\[
+ U_k=(-1)^{j+j'+k+1}\sqrt{(2j+1)(2j'+1)}
+ \begin{Bmatrix}j&j&k\\ j'&j'&1\end{Bmatrix}.
+\]
+Our normalization at the highest weight gives $d_k(x,y)=U_k\sqrt{A_k(x)/A_k(y)}$ for a common rank. Indeed the tensor norms below convert the normalized-trace orthonormal basis to our basis by just this ratio. These coefficients and their multiplication rule are classical. We recall their derivation to use them for extrema over unknown paths.
+
+\begin{lem}\samepage
+On the hyperfine levels at $x$ there are real orthogonal functions $\phi_{xk}$, $0\leq k\leq\min(x,3)$, equal to $1$ at $F=(x+3)/2$, with
+\[
+ \|\phi_{xk}\|^2_{\pi_x}=\frac{1}{(2k+1)A_k(x)A_k(3)}.
+\]
+For a rank $k$ present at both ends of a step one has
+\[
+ P_{xy}\phi_{yk}=d_k(x,y)\phi_{xk},\qquad
+ d_k(x,y)=
+ \begin{cases}
+ 1 & y=x-2,\\
+ 1-2k(k+1)/(x(x+2)) & y=x,\\
+ A_k(x)/A_k(x+2) & y=x+2.
+ \end{cases}
+\]
+A rank absent at the receiving end of the operator map is sent to zero.
+\end{lem}
+\begin{proof}
+Put $j=x/2$. In the spin $k$ summand of $\mathrm{End}(V_j)$ take spherical tensors $T_{kq}^{x}$ with the usual phases, $-k\leq q\leq k$. Normalize the expectation of the component $q=0$ in the highest weight vector to be one. To see the resulting norm, start with the matrices with entries
+\[
+ (-1)^{j-m}\sqrt{2k+1}
+ \begin{pmatrix}j&k&j\\-m&q&m'\end{pmatrix}.
+\]
+Their ordinary Hilbert--Schmidt norm is one by orthogonality. At $q=0$, $m=m'=j$, the square of the entry is $(2k+1)A_k(x)/(x+1)$ by the factorial formula for the $3j$ symbol \cite{Edmonds}. Thus after our rescaling every component has squared norm $1/((2k+1)A_k(x))$ in normalized trace.
+
+Take the invariant contraction
+\[
+ X_{xk}=\sum_{q=-k}^k(-1)^q T^x_{kq}\otimes T^3_{k,-q}.
+\]
+Its eigenvalue on the total spin $F$ space is our $\phi_{xk}(F)$. The contractions are self-adjoint and orthogonal, and summing the $2k+1$ squared norms gives the formula. The product of the two highest weight vectors has total spin $(x+3)/2$. Only the $q=0$ term contributes to its expectation, giving one. The number of functions equals the number of allowed $F$ values.
+
+For the step from $x$ to $y$ let $V:V_{x/2}\to V_{y/2}\otimes V_1$ be the isometric Clebsch--Gordan inclusion. On electronic observables the map is
+\[
+ B\longmapsto V^*(B\otimes 1)V.
+\]
+It acts trivially on the spectator nucleus. Its restriction after adjoining that nucleus to the invariant observables is $P_{xy}$ by the recoupling argument above. By equivariance and multiplicity one, each tensor of rank $k$ goes to a scalar multiple of the corresponding tensor, with the same scalar for all $q$. If the rank is absent the image vanishes.
+
+For $y=x-2$, $V$ takes the highest weight vector to a product of highest weight vectors, up to phase. Evaluating the component $q=0$ gives scalar one. For $y=x+2$ use the adjoint relation for the dimension weights. The scalar is the ratio $\|\phi_{yk}\|^2/\|\phi_{xk}\|^2=A_k(x)/A_k(y)$.
+
+Finally, when $y=x$, the map in Cartesian coordinates is $B\mapsto\sum_i J_i B J_i/(j(j+1))$, since the three angular momentum matrices form a vector operator and $\sum_iJ_i^2=j(j+1)1$. On rank $k$ the Casimir identity gives
+\[
+ k(k+1)B=\sum_i[J_i,[J_i,B]]=2j(j+1)B-2\sum_i J_iBJ_i.
+\]
+This gives the middle multiplier and finishes the proof.
+\end{proof}
+
+Consider a path $w=(x_0,\ldots,x_n)$ with $x_0=17$ and $x_n=15$. For each $k$ put $D_k(w)=\prod_{i=1}^n d_k(x_{i-1},x_i)$, setting the product to zero if the rank disappears. A step with $y=x$ will be called a horizontal step. All references to ascending and descending spins concern $2J$, while the atomic energy always decreases.
+
+\begin{thm}\samepage
+The probability $p_9(w)$ of ending at $F=9$ from $F'=10$ along $w$ is given by
+\[
+ p_9(w)=\frac{19}{64}+\frac{513}{1088}D_1(w)
+           +\frac{665}{3264}D_2(w)+\frac{91}{3264}D_3(w).
+\]
+In particular paths with the same counts of each upward and horizontal spin step give the same answer.
+\end{thm}
+\begin{proof}
+Expand the indicator of the top level at $x=15$ in the orthogonal basis. Its $k$-th coefficient is $\pi_{15}(9)/\|\phi_{15,k}\|^2$ since $\phi_{15,k}(9)=1$. Transport backwards along the path and evaluate at the top level of $x=17$. This gives the four stated coefficients. Downward steps have multiplier one whenever the rank exists. A visit to $x=1$ requires a subsequent step from $1$ to $3$, so the upward counts also detect the missing ranks.
+\end{proof}
+
+The same computation with an arbitrary endpoint gives all four probabilities. In the order $6,7,8,9$ the answer is the row vector
+\[
+ (1,D_1,D_2,D_3)
+ \begin{pmatrix}
+ 13/64&15/64&17/64&19/64\\
+ -117/320&-207/1088&27/320&513/1088\\
+ 13/64&-165/1088&-49/192&665/3264\\
+ -13/320&117/1088&-91/960&91/3264
+ \end{pmatrix}.
+\]
+For example, the entries in column $F$ are $\pi_{15}(F)\phi_{15,k}(F)/\|\phi_{15,k}\|^2$. One can get them without evaluating tensors by orthogonalizing $1,z,z^2,z^3$ for $z=F(F+1)$ in the weights $\pi_{15}$ and normalizing each at $F=9$. Indeed $z$ is an affine function of the scalar product of the two spin vectors. Its $k$-th power has electronic tensor ranks at most $k$, by successive coupling with rank one. The first $k+1$ powers are independent for $k\leq3$, proving the assertion.
+
+\section{Bounds without a level catalogue}
+
+We first allow every sequence of positive odd integers starting at $17$ and ending at $15$, with steps $0,\pm2$. We require an odd number of steps, at least three. In particular there must be an even number of horizontal steps. The restriction on parity will matter at the lower end of the range.
+
+Write $b_k(x)=d_k(x,x)$ and $u_k(x)=d_k(x,x+2)$. With $t=k(k+1)$ we have
+\[
+ b_k(x)=1-\frac{2t}{x(x+2)},\qquad
+ u_k(x)=\left(1-\frac{t}{(x+1)(x+2)}\right)
+         \left(1-\frac{t}{(x+2)(x+3)}\right)
+\]
+for ranks that are present. All these multipliers have modulus at most one. For $k>0$ the two factors in $u_k(x)$ are positive and increasing for $x\geq k$. The horizontal factor increases as well and is positive for $x\geq5$ in our range of ranks.
+
+\begin{thm}\samepage
+For any indirect return under the angular rules above,
+\[
+ \frac{81}{340}\leq p_9(w)\leq\frac{108943}{110466}.
+\]
+Both bounds are attained. If $2J$ remains at least $3$, the lower bound can be replaced by $19/64$.
+\end{thm}
+\begin{proof}
+If an upward step occurs, its first occurrence starts at $x\leq17$. For each rank $k=1,2,3$ this gives $|D_k|\leq u_k(17)$, including the case of a rank killed on the path. If there is no ascent there are at least two horizontal steps at $17$ or $15$, giving $|D_k|\leq b_k(17)^2<u_k(17)$ by substitution. Since the coefficients are positive the path $(17,19,17,15)$ gives the upper bound.
+
+For the other direction, suppose first that $x\geq3$ throughout. Only $b_3(3)=-3/5$ can be negative, and its modulus $3/5$ is smaller than $b_1(3)=11/15$. For every step in this range $|d_3|\leq d_1$, while $d_2\geq0$. The coefficient of $D_1$ exceeds that of $D_3$, so in fact $p_9>19/64$ since $D_1>0$. This is a sharp infimum. Take an increasing even number of horizontal steps at $17$ before dropping to $15$. All three nonconstant products tend to zero.
+
+A visit to $1$ erases ranks two and three. Only the horizontal multiplier $b_1(1)=-1/3$ can now make the answer smaller than $19/64$. To do so we need an odd number of horizontal steps there. We must also ascend from $1$ to $15$, at cost
+\[
+ \prod_{x=1,3,\ldots,13}u_1(x)=\frac{A_1(1)}{A_1(15)}=\frac{17}{45}.
+\]
+There must be another horizontal step at some $x\geq3$. If the largest spin label visited is $17$, this gives a factor at most $b_1(17)=319/323$. If the largest is $19$ or at least $21$, respectively, the additional factors are bounded by
+\[
+ u_1(17)b_1(19)<b_1(17),\qquad u_1(17)u_1(19)<b_1(17).
+\]
+These two inequalities follow immediately from the displayed formulas. Consequently
+\[
+ p_9(w)\geq\frac{19}{64}-
+ \frac{513}{1088}\frac{17}{45}\frac13\frac{319}{323}=\frac{81}{340}.
+\]
+For equality take one horizontal step at $17$, go straight down to $1$, take one horizontal step there and go straight up to $15$. This uses $17$ emissions.
+\end{proof}
+
+This last construction explains why information on intermediate levels matters. It takes an excursion down to $J=1/2$ to produce the small value. Whether the atom can make such an excursion and still get back to the ground electronic level is a question about the ordering of its spectrum.
+
+
+\section{The terbium graph}
+
+We now impose the actual order of a specified list of electronic levels. Using the neutral terbium table of Kramida et al.\ \cite{NIST}, retain the rows with numerical energies from $0$ to $23107.25$ in $\mathrm{cm}^{-1}$, both endpoints included. Retain the nominal entries marked with a question mark. Read parity from the term, carrying the term across its continuation rows. The list, with $2J$ and parity, accompanies the calculation. One must filter by energy since the table groups members of terms together.
+
+\begin{defn}\samepage
+Join $v$ to $u$ if $E_v>E_u$, the parities differ and $|x_v-x_u|\leq2$, where $x_v=2J_v$. Write $t$ for the proposed upper level and $g$ for the ground level. The return graph consists of the vertices and edges on directed paths from $t$ to $g$.
+\end{defn}
+
+This graph deliberately admits edges which may be very weak or have zero reduced matrix element. Deleting any subset of the edges can only narrow the range of conditional answers, provided a return is still possible. Adding missing levels or admitting magnetic dipole decays is a different matter.
+
+The size of the calculation can be understood from the following counts. There are $161$ odd and $90$ even levels. Of the odd levels below $t$, besides $g$, the possible first destinations have the distribution
+\[
+ \begin{array}{c|ccc}
+ x&15&17&19\\ \hline
+ \text{number of levels}&17&8&3\\
+ \text{possible }F\text{ from }10&9&9,10&9,10,11
+ \end{array}
+\]
+and so there are $28$ first destinations with $42$ hyperfine options in total. The graph before restriction has $5175$ edges. A downward pass from $t$ reaches $115$ vertices. Intersecting with the vertices reached in a reverse pass from $g$ leaves $106$ vertices and $1530$ edges. The doubled spins on this intersection are precisely $9,11,13,15,17,19$.
+
+\begin{thm}\samepage
+On the return graph there are $54\,863\,449$ indirect electronic paths. Among these the least probability of ending at $F=9$ from $F'=10$ is
+\[
+ L=\frac{13736762031939926851803179}{19477302031384224885000000}
+     =0.7052702684\ldots
+\]
+and the largest is $U=108943/110466$. The same path minimizes the three nonconstant angular multipliers simultaneously.
+\end{thm}
+\begin{proof}
+Here and below the finite calculations are performed in rational arithmetic. We give both the recursions and the checks for attaining equality. For $k=1,2,3$ initialize $B_k(g)=1$ and in order of increasing energy put
+\[
+ B_k(v)=\min_{v\to u}d_k(x_v,x_u)B_k(u)
+\]
+on the return graph. All factors are positive here. By induction the result is the smallest product along any suffix from $v$ to $g$. Thus a lower bound is obtained by substituting $B_k(t)$ for $D_k$ in the four-term formula. Ordinarily different paths could minimize these products.
+
+In this case all three minima are attained on the sequence
+\[
+ (17,15,15,13,13,15,17,15,15,15,15,13,11,11,9,9,9,11,13,13,13,15).
+\]
+For reproducibility the corresponding energies for one realization, in order, are
+\[
+\begin{array}{rrrrrr}
+23107.25&22838.79&19920.41&19658.41&17875.98&17409.62\\
+17249.59&16719.01&16431.13&16051.64&15387.79&14998.90\\
+13666.46&13616.27&12776.31&6174.925&5829.860&4670.455\\
+3719.705&2771.675&285.500&0&&
+\end{array}
+\]
+and each consecutive pair belongs to the graph. More explicitly, the three values at $t$ are given by the same expression for the corresponding rank,
+\[
+ B_k(t)=b_k(9)^2 b_k(11)b_k(13)^3 b_k(15)^4
+             u_k(9)u_k(11)u_k(13)^2u_k(15).
+\]
+This identity is checked by the minimum recursion with the supplied list. Substituting gives $L$. For the maximum the angular upper bound is attained by the last row of the three-photon table.
+
+For the path count initialize $C_g(z)=1$ and put $C_v(z)=z\sum_{v\to u}C_u(z)$. Each path is counted once according to its first edge. The table below gives the coefficients at $t$ without the direct term $z$. Their sum gives the count.
+\end{proof}
+
+We give more detail on the enumeration since a count of electronic paths is easily confused with a distribution of photons. For each vertex keep a dictionary of angular sequences, with their multiplicities. At $g$ start with $(15)$ of multiplicity one. At $v$ prepend $x_v$ to every sequence at each successor, adding multiplicities on coincidences. For example, the six pairs of intermediate spins in the three-photon calculation, in the order of the table in Section 2, have multiplicities
+\[
+ 182,\quad 203,\quad 114,\quad 98,\quad 55,\quad 21.
+\]
+Thus $203$ different choices give the same angular answer for the pair $(15,15)$. Even these choices need not be equally probable. All have the same endpoints, but their photon frequencies and the competing exits from their intermediate levels can differ.
+
+Here are the results over all lengths. The two right columns give the extremal probabilities, rounded to six places, at the indicated length.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Photons & Electronic paths & Angular sequences & Minimum & Maximum\\
+\midrule
+3  & $673$ & 6 & 0.961598 & 0.986213\\
+5  & $25\,495$ & 35 & 0.926272 & 0.969510\\
+7  & $335\,276$ & 190 & 0.887597 & 0.953405\\
+9  & $2\,031\,226$ & 752 & 0.834537 & 0.930448\\
+11 & $6\,710\,146$ & 2039 & 0.789144 & 0.904976\\
+13 & $13\,140\,335$ & 4103 & 0.759578 & 0.883903\\
+15 & $15\,735\,624$ & 5494 & 0.735619 & 0.859673\\
+17 & $11\,343\,174$ & 4580 & 0.726979 & 0.835385\\
+19 & $4\,597\,980$ & 2228 & 0.710395 & 0.812110\\
+21 & $881\,568$ & 540 & 0.705270 & 0.781824\\
+23 & $61\,952$ & 48 & 0.719798 & 0.747622\\
+\bottomrule
+\end{tabular}
+\end{center}
+The $20\,015$ indirect angular sequences reduce to $5486$ different lists of upward and horizontal step counts. The extremal sequence of length $21$ occurs on $840$ electronic paths. The minimum thus occurs two steps before the maximum length.
+
+\begin{center}
+\begin{tikzpicture}[x=.466cm,y=11.2cm,font=\small]
+\foreach \p in {0.7,0.8,0.9,1.0}{
+\draw[black!14] (2,\p)--(24,\p);
+\node[left] at (2,\p) {\p};}
+\foreach \n/\a/\b in {3/.961598/.986213,5/.926272/.969510,7/.887597/.953405,9/.834537/.930448,11/.789144/.904976,13/.759578/.883903,15/.735619/.859673,17/.726979/.835385,19/.710395/.812110,21/.705270/.781824,23/.719798/.747622}{
+\draw[line width=3pt,teal!55] (\n,\a)--(\n,\b);
+\fill[teal!75!black] (\n,\b) circle(1.9pt);
+\fill[magenta!78!black] (\n,\a) circle(1.9pt);
+\node[below] at (\n,.696){\n};}
+\node[above right] at (2,1.005) {Probability of reaching $F=9$};
+\node[below] at (13,.66){Number of emitted photons};
+\end{tikzpicture}
+
+{\small Range for each cascade length. A bar gives bounds, with no weighting by rates.}
+\end{center}
+
+To see why a uniform average of the rows would be misleading, imagine that a single intermediate level decays almost exclusively to the ground. It might still have thousands of longer paths starting there. Their combined probability could be arbitrarily small. For known electronic probabilities $a_{vu}$ one can instead use the vector recursion
+\[
+ h_g(F)=1_{\{F=9\}},\qquad h_v=\sum_{v\to u} a_{vu}P_{x_v x_u} h_u.
+\]
+Use zero at all other terminal vertices. Keeping the original probabilities on the edges is essential. Renormalizing after deleting edges to dead ends would bias the answer. Starting with $h_g=1$ gives the probability of electronic return, and division gives the conditional result whenever the denominator is positive. For indirect returns one omits $t\to g$ in both sums.
+
+\subsection*{Allowing magnetic dipole radiation}
+
+Nine levels reached from the upper state have no lower electric dipole exit in the list. Their energies in $\mathrm{cm}^{-1}$ are
+\[
+ 509.845,\ 1371.045,\ 2310.090,\ 2419.480,\ 2840.170,\ 3819.850,\
+ 11331.14,\ 12283.30,\ 13398.40.
+\]
+A weak decay can be important at such a level. Let us add same-parity edges with the same energy and angular momentum tests, to represent possible magnetic dipole (M1) emission in addition to electric dipole (E1) emission. Both operators have rank one. We assume a purely electronic transition operator with the nucleus a spectator, and again use a common frequency factor for each line. These rules allow many more edges than a calculation of the actual matrix elements might retain.
+
+\begin{thm}\samepage
+On the enlarged graph the sharp lower bound for $p_9$ is $19/80$. To attain it requires at least $11$ magnetic steps. With at most one such step the sharp lower bound is $0.6824111857\ldots$.
+\end{thm}
+\begin{proof}
+The argument in Section 4 still applies until the use of an even number of horizontal steps. Without that constraint we can omit the extra horizontal step at $17$, obtaining
+\[
+ p_9\geq\frac{19}{64}-\frac{513}{1088}\frac{17}{45}\frac13=\frac{19}{80}.
+\]
+Equality requires a straight descent from $17$ to $1$, a single horizontal step there and a straight ascent to $15$. Indeed any additional ascent or horizontal step has rank-one multiplier strictly smaller than one in modulus. The following path in descending energy realizes equality with $11$ same-parity edges,
+\[
+\begin{array}{rrrrrr}
+23107.25&22838.79&17875.98&17740.60&13751.41&13729.12\\
+12296.45&10920.18&6259.09&4018.21&3705.82&3174.575\\
+2419.48&1371.045&509.845&285.5&0&
+\end{array}
+\]
+where the tentative entry $12296.45$ is used in the nominal graph.
+
+For the restriction on the number of M1 steps we give an exact finite computation. At each $v$ and remaining count $r$ keep the least and greatest possible suffix products $l_k(v,r)$ and $h_k(v,r)$ for each rank. Initialize both to one at $(g,0)$ and leave impossible states empty. For a successor $u$ put $s=r-1_{\{\text{same parity}\}}$. Form both products
+\[
+ d_k(x_v,x_u)l_k(u,s),\qquad d_k(x_v,x_u)h_k(u,s)
+\]
+for every possible successor state. Take their minimum and maximum. Keeping both ends allows for negative multipliers.
+
+The three minima need not come from the same path. Extend prefixes from $t$, initially with the three positive coefficients of Theorem 3.2. Multiply their current values $c_k$ by the respective factors at each extension. A lower bound for every completion of a prefix ending at $(v,r)$ is
+\[
+ \frac{19}{64}+\sum_{k=1}^3\min\{c_kl_k(v,r),c_kh_k(v,r)\}.
+\]
+Discard a prefix only if this cannot improve the best completed value, or if its state and coefficients have already been treated. Among possible next vertices with the same spin and parity one may retain the highest energy, keeping $g$ separately. It allows every continuation of a lower such vertex, with identical spin and parity steps. This proves the search rule by induction on the descending graph.
+
+The results of this recursion in \texttt{extra.py} are as follows. The row at $r$ gives the minimum with exactly $r$ magnetic steps, rounded to six places. The last column counts all photons in one minimizing return.
+\begin{center}
+\begin{tabular}{rrr@{\qquad\qquad}rrr}
+\toprule
+$r$ & Minimum & Photons & $r$ & Minimum & Photons\\
+\midrule
+0 & 0.705270 & 21 & 6 & 0.489945 & 27\\
+1 & 0.682411 & 22 & 7 & 0.435624 & 28\\
+2 & 0.661323 & 23 & 8 & 0.426618 & 29\\
+3 & 0.633771 & 24 & 9 & 0.411615 & 20\\
+4 & 0.601557 & 25 & 10 & 0.238431 & 17\\
+5 & 0.558502 & 26 & 11 & 0.237500 & 16\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each successive value is strictly smaller, giving also the minimum for at most $r$ steps. The first attainment of $19/80$ occurs at $r=11$ as claimed.
+\end{proof}
+
+The parity issue affects a population measurement as well. A path through $15098.95$, $3719.705$ and $2771.675$ before reaching $0$ has three E1 steps followed by an M1 step. Its angular sequence $(17,15,13,13,15)$ gives $p_6=1/168000$. Thus four photons suffice in the enlarged graph. We have no estimate for the strength of this particular path. In the next section we return to E1 emission alone.
+
+\section{A test with the lowest hyperfine level}
+
+The distinction between three photons and a longer cascade can be observed in principle without detecting the individual photons. It requires an ensemble prepared at $F'=10$ and a measurement of the ground hyperfine populations before further optical pumping. We assume that the readout has been corrected for any differences in detection efficiency.
+
+\begin{prop}\samepage
+In the electric dipole catalogue model with common frequency factors the largest possible probabilities of finishing at $F=6,7,8$ are, respectively,
+\[
+ 0.0099929011\ldots,\qquad 0.0586722333\ldots,\qquad 0.2260645970\ldots
+\]
+and all are attained on the same $21$-photon sequence which minimizes $p_9$. On paths of length at least $5$ the smallest possible $p_6$ is $13/3755844$.
+\end{prop}
+\begin{proof}
+Use the dictionary recursion of Section 5. For each list of upward and horizontal steps form $D_k$ by multiplication. Multiply $(1,D_1,D_2,D_3)$ by the matrix of Section 3 and take the largest entry in each of the first three columns over the $5486$ lists. The first maximum is
+\[
+ M=\frac{1202155830903932294727913}{120300983135020212525000000}.
+\]
+All three maxima equal the respective entries obtained by direct multiplication on the given $21$-step sequence. For the minimum in the first column restrict to lengths at least five. It occurs at $(17,19,17,15,17,15)$, giving the stated fraction. These comparisons are part of the exact calculation in \texttt{check.py}.
+\end{proof}
+
+Write $q_6$ for the population fraction in level $6$ among returning atoms and $s$ for the fraction of these atoms that emitted at least five photons. One may include the direct decays or gate them out, provided both fractions use the same ensemble.
+
+\begin{cor}\samepage
+With $m=13/3755844$ and $M$ as above, the sharp interval for $s$ from a known population $0\le q_6\le M$ is
+\[
+ \frac{q_6}{M}\leq s\leq\min\left(1,\frac{q_6}{m}\right)
+\]
+if electronic path mixtures are arbitrary.
+\end{cor}
+\begin{proof}
+Shorter paths contribute zero. On the other paths the average belongs to $[m,M]$, and any such average is realized by mixing the two extremizers. Add a three-photon path for the remaining mass. This also covers $s=0$ when $q_6=0$.
+\end{proof}
+
+Under these common-frequency assumptions, $q_6=0.001$ would imply $s>0.10$. The converse inference is much less useful since $m$ is so small. An absence of counts in a finite sample does not establish $q_6=0$. Even with perfect detection in $N$ independent returns, the probability of zero counts is $(1-q_6)^N$.
+
+There is another useful asymmetry. In the same approximation a measured population above $1\%$ at $F=6$, after allowance for uncertainty, would challenge at least one assumption. It could indicate additional levels or decay mechanisms, imperfect preparation, further scattering, or a dependence of collection on the hyperfine history. It would not by itself identify which effect is responsible.
+
+
+\subsection*{Two examples with line strengths}
+
+How much weight should one give to a $21$-photon path? We illustrate the role of the strengths with two deliberately simple choices. Condition first on leaving the direct electronic line. At each vertex give edge $v\to u$ the weight
+\[
+ S_{vu}(E_v-E_u)^3
+\]
+and divide by the sum of all outgoing weights, omitting only the direct edge from $t$ to $g$ at the start. In particular transitions to levels with no exit still consume probability. Let $R$ be the fraction of these departures which return electronically. Condition the other reported quantities on this return and write $n$ for the number of emissions.
+
+First put all $S_{vu}=1$. Then take $400$ independent sets of strengths, with each strength the square of a standard real Gaussian. For the latter we give the minimum, median and maximum of each quantity separately.
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Strengths & $R$ & $P(n=3)$ & $E(n)$ & $p_9$ & $p_6$\\
+\midrule
+Equal & 0.9681 & 0.9590 & 3.082 & 0.9706 & $1.19\cdot10^{-6}$\\
+Random, minimum & 0.5946 & 0.7128 & 3.004 & 0.9620 & $5.61\cdot10^{-8}$\\
+Random, median & 0.9467 & 0.9275 & 3.145 & 0.9692 & $2.05\cdot10^{-6}$\\
+Random, maximum & 0.9952 & 0.9981 & 3.574 & 0.9795 & $8.38\cdot10^{-6}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+To reproduce this calculation send a unit population from the upper level in decreasing energy order. Send the row vector at each vertex through the corresponding $P_{xy}$ and multiply it by the normalized electronic weight before adding it at the next vertex. Propagate a second array indexed by photon count, incrementing that count at each step. The mass at $g$ is $R$. Divide the two arrays there by $R$.
+
+The cubes of the frequency gaps favour large energy drops. In both examples short returns carry most of the weight. With equal strengths the mean number of independent electronic returns needed to see the first $F=6$ atom is about $840\,000$. This illustrates the difficulty of the test. The two strength choices ignore configuration mixing and correlations between matrix elements. Their numerical agreement on $p_9$ cannot be used as an uncertainty interval for Tb.
+
+\section{Frequency shifts}
+
+In electric dipole radiation a spontaneous rate contains a factor proportional to the cube of the photon frequency. The hyperfine components of a line have slightly different frequencies. Keeping this factor can affect even the conditional answer along a specified electronic path. A hyperfine state can make one electronic exit more likely than another.
+
+For a nominal edge $v\to u$ write $d=E_v-E_u$ in $\mathrm{cm}^{-1}$. Suppose its partial rates are of the form
+\[
+ a_{vu}P_{x_v x_u}(F,G)
+ \left(\frac{d+\varepsilon_{vu}(F,G)}{d}\right)^3,
+ \qquad |\varepsilon_{vu}(F,G)|\leq\delta.
+\]
+Here $a_{vu}\geq0$ includes the nominal frequency factor and need not be normalized. We keep the graph fixed. At each vertex the transition probabilities are found by normalizing the partial rates over \emph{all} outgoing channels. Assume positive total rate on each visited nonterminal level.
+
+For $v$ in the return graph other than $g$, let $m_v$ be its smallest downward gap in the full graph, including edges leaving the return graph. For $0\leq\delta<\min_v m_v$ put
+\[
+ r(d)=\left(\frac{d+\delta}{d-\delta}\right)^3,\qquad
+ R(g)=1,\qquad R(v)=r(m_v)\max_{v\to u} r(E_v-E_u) R(u),
+\]
+where the maximum is now on returning edges only.
+
+\begin{thm}\samepage
+Let an event concerning the hyperfine history have conditional probability between $l$ and $h$ on every indirect returning path in the common-frequency model. Upon including the indicated frequency shifts, its probability conditional on indirect electronic return belongs to
+\[
+ \left[\frac{l}{l+R(t)(1-l)},\ \frac{R(t)h}{1-h+R(t)h}\right]
+\]
+whenever the conditioning event has positive probability.
+\end{thm}
+\begin{proof}
+Fix an electronic path of positive weight. For a hyperfine history the ratio of the corrected probability to the original one contains, per step, the cubed frequency correction and the ratio of the old to the new total rate at the parent. The quotient of two numerator corrections on the same edge is at most $r(d)$. The corrected total rate divided by the nominal one is a weighted average of factors between $(1-\delta/m_v)^3$ and $(1+\delta/m_v)^3$. Thus two histories can differ in the denominator correction by a factor at most $r(m_v)$.
+
+Multiplication and the maximum recursion bound the ratio of the largest to the smallest likelihood multiplier by $R(t)$. Conditioning on the path changes all these multipliers by the same constant. For an original probability $p$ the new odds are therefore between $1/R(t)$ and $R(t)$ times the original odds, with zero and one preserved. Taking the two endpoints and mixing over the new path weights proves the result.
+\end{proof}
+
+The smallest relevant outgoing gap is $11.76\,\mathrm{cm}^{-1}$, between $15201.02$ and $15189.26$. To choose meaningful scales for the comparison we first look at actual hyperfine data.
+
+\subsection*{How large are the shifts?}
+
+Use the magnetic dipole and electric quadrupole constants $A,B$ in MHz. Put $K=F(F+1)-I(I+1)-J(J+1)$. In the usual first-order convention the displacement of a hyperfine level in MHz is
+\[
+ h(F)=\frac{AK}{2}+B\frac{3K(K+1)/4-I(I+1)J(J+1)}
+ {2I(2I-1)J(2J-1)} .
+\]
+Here we use the quadrupole term only for $I,J\geq1$. For a line $v\to u$ the correction in $\mathrm{cm}^{-1}$ is $(h_v(F)-h_u(G))/29979.2458$. We use central values from the spectroscopy compiled by Wang et al.\ \cite[Table 2]{Wang}, including the low levels measured by Childs \cite{Childs}. For the even levels see also Elantkowska et al.\ \cite{E}.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$E$ ($\mathrm{cm}^{-1}$) & $2J$ & $A$ & $B$ & Largest $|\varepsilon|$ to ground\\
+\midrule
+0 & 15 & 673.753 & 1449.330 & ---\\
+285.500 & 13 & 532.204 & 928.861 & 0.32145\\
+462.080 & 15 & 472.643 & 1154.239 & 0.24292\\
+4646.830 & 17 & 481.738 & 2245.914 & 0.38325\\
+\bottomrule
+\end{tabular}
+\end{center}
+The ground shifts in $\mathrm{cm}^{-1}$, ordered by $F$, are $-0.26893$, $-0.14062$, $0.03365$ and $0.26492$, spanning $0.53385$. On the three lines the ratios of largest to smallest cubed frequency are $1.00427$, $1.00268$ and $1.00029$, respectively.
+
+A larger absolute correction occurs even on a possible three-photon return. Consider
+\[
+ 23107.25\to19080.13\to8506.710\to0,\qquad
+ 10\to9\to8\to9
+\]
+where the second sequence gives the hyperfine levels. The intermediate values of $J$ are $15/2$ and $17/2$. Using $(A,B)=(1086.4,1616)$ and $(915.3,464)$ MHz from \cite{Wang}, the middle step gives $+0.61568\,\mathrm{cm}^{-1}$. Its angular probability is small but positive. Thus even $\delta=0.50$ misses a component of the nominal graph. The shift of this component is large compared to the last column of the table, yet very small compared to its own line frequency.
+
+\subsection*{A refinement for three photons}
+
+Taking the largest likelihood distortion and the smallest probability on different paths loses information. We can retain the path when estimating both quantities. There is also no likelihood penalty for a factor which is common to all histories on that path.
+
+\begin{prop}\samepage
+For a fixed path $w$ let $S_i$ be the set of hyperfine states reachable after $i$ steps along its prefix, starting with $S_0=\{10\}$. In the product of the factors $r(m_v)r(d)$ on each step from position $i$ to $i+1$, omit $r(m_v)$ if $|S_i|=1$ and omit $r(d)$ if both sets have size one. Write $R_w$ for the resulting product. Then
+\[
+ \min_{w}\frac{p_9(w)}{p_9(w)+R_w(1-p_9(w))}
+\]
+is a lower bound for the corrected target probability over any specified family of returning paths with arbitrary mixing.
+\end{prop}
+\begin{proof}
+A unique parent state fixes the denominator in the step probability. A unique parent and daughter fix its frequency correction as well. These factors cancel in likelihood ratios along the path. Apply the preceding theorem's odds argument path by path and then take the minimum.
+\end{proof}
+
+The table gives outward bounds. The two columns on the right use only three-photon paths, first maximizing the full product over such paths and then making the refinement on each of the $673$ paths. Elsewhere we allow all indirect E1 returns. We use the exact rational values before rounding.
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+$\delta$ & $R(t)$ at most & $p_9$ at least & $p_6$ at most & Three, basic & Three, refined\\
+\midrule
+0    & 1.0000 & 0.7052 & 0.0100 & 0.9615 & 0.9615\\
+0.20 & 1.4950 & 0.6154 & 0.0149 & 0.9525 & 0.9606\\
+0.40 & 2.2353 & 0.5170 & 0.0221 & 0.9413 & 0.9597\\
+0.50 & 2.7335 & 0.4667 & 0.0269 & 0.9349 & 0.9592\\
+0.75 & 4.5219 & 0.3460 & 0.0437 & 0.9158 & 0.9580\\
+1.00 & 7.4856 & 0.2422 & 0.0703 & 0.8916 & 0.9568\\
+\bottomrule
+\end{tabular}
+\end{center}
+Even the last two rows are sensitivity tests. We have no verified bound over every component in the catalogue. The small gaps that weaken the long-path estimate also carry a small cubic weight at comparable strengths. This effect is absent from a bound uniform in the strengths.
+
+For example, assume $\delta=0.75$ on the whole graph. If $s$ is the fraction of indirect returns with five or more emissions, then $q_6\leq0.0437s$ by the bound on $p_6$ applied to these paths. Thus $q_6=0.001$ would still imply $s>0.0228$, compared with $s>0.10$ in the common-frequency model. The exclusion of $F=6$ for three emissions is exact for all these corrections, since the forbidden entries remain zero.
+
+\section{How many cycles?}
+
+We return to the common-frequency electric dipole model. Two experiments can agree on the branching fraction of the upper level and give very different numbers of scattering cycles. One may collect an atom only if it never leaves the beam. The other may store the atom while it goes through a cascade.
+
+Let $\beta$ be the probability per excitation of leaving the direct electronic line. Conditional on such a departure, let $\rho$ be the probability of completing an electronic return within the chosen acceptance conditions. These can include confinement and a time window applied separately after each departure. Assume acceptance depends on the electronic path but does not select hyperfine histories within it. Let $p$ be the target fraction among accepted returns. Count a cycle as complete when the atom is again available at $F=9$, with no auxiliary light. We idealize all other stages of reloading as certain. Each completed cycle resets the experiment to the same law.
+
+\begin{prop}\samepage
+For $N$ independent repetitions with the above reset, the probability of completing all $N$ cycles is
+\[
+ S_N=[1-\beta(1-\rho p)]^N.
+\]
+On the specified catalogue, if $\beta\rho>0$ and the desired survival is $\eta\in(0,1)$, a necessary condition is
+\[
+ \rho U\geq 1-\frac{1-\eta^{1/N}}{\beta}.
+\]
+Replacing $U$ by $L$ gives a sufficient condition under these hypotheses.
+\end{prop}
+\begin{proof}
+The direct branch contributes $1-\beta$ and the successful detours contribute $\beta\rho p$. Raise their sum to the $N$-th power and use $L\leq p\leq U$.
+\end{proof}
+
+For a sense of scale take $\beta=10^{-5}$. Stefa\'nska et al.\ \cite{Tb} discuss this order of magnitude in the context of earlier lanthanide work. We use this as a benchmark only. The semi-empirical rates described in Table 2 of \cite{Tb} would be natural inputs for a weighted calculation. We have not verified the individual entries and keep $\beta$ free. The last two columns assume that every departure leads to an accepted electronic return.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Cycles & No recycling & $\rho=1,\ p=L$ & $\rho=1,\ p=U$\\
+\midrule
+$10\,000$ & 0.90484 & 0.97096 & 0.99862\\
+$50\,000$ & 0.60653 & 0.86298 & 0.99313\\
+$100\,000$ & 0.36788 & 0.74473 & 0.98631\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus even perfect storage and electronic return would leave a hyperfine question. In the other direction, a large value of $p$ is of little help if most slow atoms leave the collection volume before returning.
+
+A common deadline for the entire sequence requires a different calculation. Let $H$ be the measure of the additional delay on accepted electronic returns conditional on a departure, of total mass at most one. Lost atoms give no mass. We do not assume an exponential decay. Write $K$ for the measure of the same delays restricted to returns at $F=9$. Assume that conditioning on the path, acceptance and delay leaves the angular law unchanged. Then $LH\leq K\leq UH$ as measures.
+
+\begin{thm}\samepage
+With independent resets and a total allowance $T\geq0$ for extra delay, the probability of completing $N$ cycles within the allowance belongs to
+\[
+ [B_N(L,T),B_N(U,T)],\qquad
+ B_N(c,T)=\sum_{j=0}^N \binom{N}{j}(1-\beta)^{N-j}(\beta c)^j
+                  H^{*j}([0,T]),
+\]
+where $H^{*0}$ is unit mass at zero. The endpoints are sharp when the electronic path mixture and the delay law can be chosen independently.
+\end{thm}
+\begin{proof}
+The single-cycle measure of successful delays is $(1-\beta)\delta_0+\beta K$. Its $N$-fold convolution gives the measure of total delay on success. Convolution preserves order for positive measures. Insert $LH$ or $UH$ and expand. For equality assign every accepted departure to the corresponding extremal path and give it the specified delay distribution, normalized by the acceptance probability if this is positive.
+\end{proof}
+
+Here $T$ pays only for time spent outside ordinary cycling. If the ordinary cycle times have an independent common law $G$, convolve the two bounding measures with $G^{*N}$ before evaluating at a laboratory deadline. No extension of a finite-time measurement of $H$ past that deadline is needed.
+
+For example, suppose a delay is either $a$ or $2a$ with equal probability on an accepted return, and $H$ has mass $\rho$. For $T=2a$ we have $H([0,T])=\rho$, $H^{*2}([0,T])=\rho^2/4$, and all higher powers give zero there. Giving every accepted atom a fresh allowance of $2a$ after each departure would count all the higher powers and overestimate the success probability.
+
+\subsection*{Two slow last steps}
+
+In the equal-strength illustration in Section 6, the last emission comes from $462.080$ with conditional probability $0.27874$ and from $285.500$ with probability $0.19660$. One gets these fractions by recording the incoming flux into $g$ separately on each edge. Together they account for nearly half of the modeled indirect returns.
+
+For an E1 line of strength $S$ in atomic units with gap $d$ in $\mathrm{cm}^{-1}$ the spontaneous rate in inverse seconds is
+\[
+ A_{vu}=2.0261\cdot10^{-6}\,\frac{d^3 S}{2J_v+1}
+\]
+by Martin and Wiese \cite[Eq.\ (20)]{MW}. Within the E1 graph each of these two low levels has only the ground level as exit. The rates are $12.49S$ and $3.37S$ per second, respectively. If the respective strengths were one, the mean waits would be about $0.080$ and $0.297$ seconds. The waits are random. No positive lower bound on an individual waiting time follows from its mean.
+
+For a concrete consequence consider the equal unit strengths example, with only spontaneous E1 radiation and independent exponential holding times. Conditional on an eventual indirect electronic return, the fraction still waiting to return at time $T$ in seconds is at least
+\[
+ 0.2787\,e^{-12.50T}+0.1965\,e^{-3.37T}.
+\]
+Indeed, keeping only the last holding time shortens the wait. The displayed coefficients are rounded down and the rates up. At $T=0.1$ this gives over $22\%$, even without any additional magnetic loss.
+
+Thermal radiation also matters on long time scales. For an isotropic blackbody at temperature $\Theta$, the Einstein relations \cite{Dem} give a mean mode occupation and an absorption rate
+\[
+ \bar n=\frac{1}{\exp(hcd/(k_B\Theta))-1},\qquad
+ A_{\rm abs}=\frac{2J_v+1}{2J_g+1}\bar n A_{vg},
+\]
+using consistent length units and a statistical mixture in the lower level. At $295$ K the ratios $A_{\rm abs}/A_{vg}$ are $0.289$ and $0.117$ for $285.500$ and $462.080$ respectively. The total downward rate is multiplied by $1+\bar n$. Absorption out of the ground changes a delayed readout after a first return. Absorption from an intermediate state can change the first return itself. The strictly descending graph describes the spontaneous part of this problem.
+
+\subsection*{A magnetic trap for terbium}
+
+Hancox et al.\ \cite{Hancox} have already trapped neutral terbium by buffer-gas loading. Hancox \cite[Chapter 5, Figs.\ 5.10--5.11]{Thesis} reports an exponential decay time of $107\pm10$ ms for the low-field-seeking Tb signal in a $1.15$ T trap. The temperature inferred from a spectrum taken $100$ ms after ablation was $0.8$ K. The probe used for Tb is particularly interesting here. Table 2.3 of the thesis gives the transition from the ground to the $23043.43\,\mathrm{cm}^{-1}$ level with $J'=13/2$. This is precisely the line on which we will consider repumping.
+
+The numerical proximity to the delays above suggests comparing two clocks. For an exponential storage time of mean $\tau$ independent of a single radiative wait of rate $A$, the probability of radiating before the atom is lost is
+\[
+           \int_0^\infty A e^{-At}e^{-t/\tau}\,dt
+                  =\frac{A\tau}{1+A\tau}.
+\]
+Putting $\tau=107$ ms as a scale and using the illustrative unit strengths gives about $0.57$ and $0.26$ for the levels at $462.080$ and $285.500$, respectively. These numbers illustrate the effect of a competing loss. The measured decay involved helium collisions and diffusion of a trapped ensemble. It supplies neither the storage law of the two excited levels nor the acceptance of a magneto-optical trap.
+
+There is also a way to look for one of the slow populations directly. Gadelshin et al.\ \cite[Fig.\ 2, scheme A]{Gad} used a thermally populated level at $462.1\,\mathrm{cm}^{-1}$ as the starting point of a resonance ionization scheme at $406.16$ nm. In a pump and probe experiment one could vary the delay on separate samples and subtract the signal with the pump off. Such a destructive probe would measure occupation of the intermediate level, subject to calibration. Feeding from higher levels would have to be separated before fitting a lifetime.
+
+\section{Repumping the hyperfine levels}
+
+Suppose now that an atom has reached the electronic ground level and that we have the option of addressing extra hyperfine components. For the moment we count actual excitations, with each emission going back along the same electronic line. The three available components connect $6$ to $7$, $7$ to $8$, and $8$ to $9$, respectively, where the second entry is in the upper manifold.
+
+For an atom initially at $F$, absorption on its assigned component gives $F'=F+1$. The decay leaves it at $F,F+1$ or $F+2$, subject to the endpoint $9$. Hence the transition matrix on the four ground levels, with the target absorbing, is exactly $M_0=P_{17,15}$ computed in Section~2. In particular there is no downward step in $F$. This special feature depends on the choice of components.
+
+\begin{lem}\samepage
+In the catalogue model the input probabilities to the repumping problem satisfy $p_6\leq p_7\leq p_8\leq p_9$ for every mixture of electronic return paths from $F'=10$.
+\end{lem}
+\begin{proof}
+For each of the $16$ ordered pairs $x,y$ in $\{9,11,13,15,17,19\}$ with $|x-y|\leq2$, the rows of $P_{xy}$ are stochastically increasing. This is a finite rational check. For consecutive rows in increasing $F$ subtract the second from the first and sum the first one, two or three columns. All $144$ sums are at least zero, as checked directly from the $6j$ formula in the accompanying code.
+
+Initially the density relative to $\pi_{17}$ is increasing, being zero except at the top. By the adjoint relation the new density relative to $\pi_y$ is obtained by applying $P_{yx}$ to the old density. Stochastic ordering preserves increasing functions. At the endpoint the weights $\pi_{15}$ themselves increase, proving the assertion after multiplication and averaging.
+\end{proof}
+
+For a set $S\subset\{6,7,8\}$ keep the corresponding rows of $M_0$ and replace every other row by that of the identity. An atom at an unaddressed lower level thus stays there. We now compare this experiment with one in which all three components are available.
+
+\begin{thm}\samepage
+Let $z_F(m)=(M_0^m)_{F,9}$ with rows and columns indexed from $6$. For a fixed number $b$ of allowed components and a budget of $m$ trials per atom, the optimal final target fraction is
+\[
+ p_9+\sum_{F=9-b}^{8}p_F z_F(m)
+\]
+for every input satisfying $p_6\leq p_7\leq p_8$. It is attained with $S=\{9-b,\ldots,8\}$, interpreted as empty for $b=0$.
+\end{thm}
+\begin{proof}
+The explicit matrix has stochastically increasing rows, so $z_F(m)$ increases weakly with $F$. For any $S$ an atom starting outside $S$ below $9$ gives zero success. From a level in $S$ the success probability is at most $z_F(m)$, by following the unrestricted chain until it attempts to use a missing component. Thus the gain is bounded by the sum of the $b$ largest products $p_Fz_F(m)$. They occur at the highest $b$ levels. Starting there the unrestricted chain cannot move down, so all those bounds hold with equality simultaneously.
+\end{proof}
+
+With only the component $8\to9$, the chance of staying at $8$ on a trial is $50/51$. This proves the last assertion of Theorem C. To reach a success probability of one half from $8$ requires $36$ trials, since the probability after $35$ is $0.499972\ldots$.
+
+The following table gives the least target fraction over all catalogue paths, with the best choice of components in each column. The common worst path from Section 6 works for every column, since the failure probability is a sum of the three lower populations with coefficients between zero and one, and that path maximizes all three.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+Trials per atom & No extra light & $8$ & $7,8$ & $6,7,8$\\
+\midrule
+1 & 0.70527 & 0.70970 & 0.70971 & 0.70971\\
+10 & 0.70527 & 0.74588 & 0.74728 & 0.74730\\
+36 & 0.70527 & 0.82051 & 0.83304 & 0.83362\\
+100 & 0.70527 & 0.90013 & 0.94044 & 0.94481\\
+$\infty$ & 0.70527 & 0.93133 & 0.99001 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+The limiting row follows since each addressed level has a positive chance to move up. The time needed for these trials is unknown. A trial at another hyperfine component could also initiate a new cascade. If each trial independently fails irreversibly with probability $e$ before the direct decay, the one-component success from $8$ becomes
+\[
+ \frac{1-e}{51}\sum_{j=0}^{m-1}\left(\frac{50(1-e)}{51}\right)^j.
+\]
+Its limiting value is $(1-e)/(1+50e)$. Thus even a small competing loss can matter when a large number of trials is required.
+
+
+\section{Comparing repumping lines}
+
+The comparatively small probability $1/51$ comes from a particular choice of the upper electronic level. We now change that level. In doing so we must distinguish three pieces of information. The electronic line must be accessible. A hyperfine component of that line must absorb light from the unwanted level. Finally the excited atom must decay to the desired level.
+
+Gadelshin et al.\ \cite[Fig.\ 2]{Gad} investigated three transitions from the ground in a laser ionization experiment. The same three lines are listed in the NIST Handbook \cite{Hand}. We use the air wavelengths as labels and the energies of \cite{NIST} for identification.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Wavelength (nm) & Upper energy ($\mathrm{cm}^{-1}$) & $2J'$ in NIST & Upper $F'$ in NIST coupling\\
+\midrule
+431.88 & $23147.92$ & $15$ & $6,7,8,9$\\
+432.64 & $23107.25$ & $17$ & $7,8,9,10$\\
+433.84 & $23043.43$ & $13$ & $5,6,7,8$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The observation of excitation in an ionization experiment establishes access to an electronic line. It does not determine the efficiency of selective hyperfine pumping. In particular intensities in an emission spectrum cannot be inserted as branching fractions.
+
+There is an assignment issue in the first row. Gadelshin et al.\ use the NIST spin label, whereas Tables 3 and 4 of Elantkowska et al.\ \cite{E} put $23147.92$ in the $J'=13/2$ block. The latter assignment precludes $F'=9$. The comparison involving $F'=9$ on that line is therefore conditional on the NIST assignment. This level is above $23107.25$ and cannot affect any of the preceding downward cascades. Both sources assign $J'=13/2$ to $23043.43$.
+
+\subsection*{One excitation}
+
+Put $y=2J'$ and denote the excited hyperfine level by $G$. On a direct electronic return the probability of reaching the target is $B=P_{y,15}(G,9)$. The angular fraction of absorption out of an unpolarized $F$ into that component, averaged over polarizations and normalized within the electronic line, is $A=P_{15,y}(F,G)$. Indeed detailed balance gives
+\[
+ A=\frac{16}{y+1}\frac{2G+1}{2F+1}P_{y,15}(G,F).
+\]
+The right side sums to one over $G$. This normalization factors out the strength of the electronic transition. We assume a common frequency factor within each line.
+
+\begin{prop}\samepage
+For a guaranteed excitation followed by direct return, the best possible probabilities of reaching $9$ from $8$ and $7$ among the three NIST assignments are respectively $50/51$ and $133/136$. The first uses $y=15,G=9$ and the second uses $y=13,G=8$. Starting at $6$ one cannot reach $9$ in one trial.
+\end{prop}
+\begin{proof}
+A pair of dipole transitions can raise $F$ by at most two. The only possible upper levels for success from $7$ and $8$ are therefore $G=8$ and $G=8,9$, respectively. Here are all entries with $AB>0$, computed with the formula of Section 2. The last column anticipates the comparison at fixed incident flux. It gives $C=(y+1)AB/16$ divided by its value on the $y=17$, $G=F+1$ component at the same $F$.
+\begin{center}
+\begin{tabular}{cccrrr}
+\toprule
+$F$ & $G$ & $y$ & Absorption $A$ & Return $B$ & Relative $C$\\
+\midrule
+7 & 8 & 17 & $133/136$ & $1/6936$ & $1$\\
+7 & 8 & 15 & $14/425$ & $19/867$ & $1024/225$\\
+7 & 8 & 13 & $1/4200$ & $133/136$ & $289/225$\\
+\midrule
+8 & 9 & 17 & $7600/7803$ & $1/51$ & $1$\\
+8 & 9 & 15 & $19/867$ & $50/51$ & $1$\\
+8 & 8 & 17 & $95/3672$ & $1/6936$ & $1/5120$\\
+8 & 8 & 15 & $242/255$ & $19/867$ & $121/125$\\
+8 & 8 & 13 & $1/40$ & $133/136$ & $127449/128000$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Taking the maxima in the return column gives the result.
+\end{proof}
+
+The sharp common-frequency E1 population bounds give an illustration. On the worst path of Section 5 the two best components give a target fraction after one trial of
+\[
+ p_9+\frac{50}{51}p_8+\frac{133}{136}p_7=0.9842802\ldots
+\]
+as compared with $0.7097113\ldots$ on the original line. Both figures presuppose excitation of every addressed atom and direct decay. In particular the factor $1/4200$ in the absorption column has been left out of this comparison.
+
+\subsection*{One upper level for both populations}
+
+An alternative uses just the $433.84$ nm electronic line. Excite both populations to the same $G=8$. The bottom row of $P_{13,15}$ gives the distribution on the four ground levels,
+\[
+ \left(0,\frac1{5440},\frac7{320},\frac{133}{136}\right).
+\]
+Thus the atom either arrives at the target or remains in one of the two addressed levels. With the same ideal assumptions, after $m$ trials the target fraction is
+\[
+ p_9+(p_7+p_8)\left[1-\left(\frac3{136}\right)^m\right].
+\]
+The worst-path example gives $0.9837261\ldots$ in one trial. This alternative requires no assignment at $23147.92$.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small]
+\draw[very thick,blue!65!black] (2.1,3.55)--(8.7,3.55) node[right,black] {$J'=13/2,\ G=8$};
+\draw[thick] (-.25,0)--(2.4,0) node[midway,below] {$F=7$};
+\draw[thick] (3.4,.42)--(6.05,.42) node[midway,below] {$F=8$};
+\draw[very thick,teal!80!black] (7.5,1.05)--(10.55,1.05) node[midway,below,black] {$F=9$};
+\draw[->,thick,blue!70!black] (1.1,.07)--(3.35,3.49) node[pos=.47,above left] {$1/4200$};
+\draw[->,thick,blue!70!black] (4.72,.49)--(4.72,3.49) node[midway,right] {$1/40$};
+\draw[->,very thick,teal!80!black] (7.05,3.49)--(9.03,1.12) node[midway,right] {$133/136$};
+\end{tikzpicture}
+
+\small Two excitation frequencies on the $433.84$ nm line. Blue labels are absorption fractions. The green label is conditional on a direct decay. The two weak return arrows are omitted.
+\end{center}
+
+Because the upper level is common, the separation of the two optical frequencies is independent of its hyperfine constants. It equals the ground splitting
+\[
+ \nu_{7,8}-\nu_{8,8}=h_g(8)-h_g(7)\simeq 5224.39\ {\rm MHz}.
+\]
+Using $A=685.7$ and $B=915$ MHz for the upper level as tabulated from private communication in \cite[Table 4]{E}, the two nominal frequency offsets from the electronic centroid are $+11130$ and $+5906$ MHz. The component from $9$ to this same upper level is near $-1028$ MHz in this convention. These are first-order estimates. The ground splitting is better determined.
+
+The two frequencies can be applied simultaneously or in separate pulses. The assumption of guaranteed excitation hides a difficulty with coherent light. We return to this point in Section 11. First we compare the costs of exciting the various components.
+
+\subsection*{Incident photons and successful excitations}
+
+Suppose we compare two components with the same incident number of photons per unit area. Even at exact resonance the atom need not absorb equally well on the two components. A useful way to see what can cancel is to begin with the angular calculation for arbitrary spins.
+
+\begin{thm}\samepage
+Let the lower electronic angular momentum be $j>0$, the nuclear spin $I>0$, and $T=j+I$. For upper total spin $G=T$, direct spontaneous emission to the lower electronic level has the following branching matrix, with rows $J'=j,j+1$ and columns $F=T-1,T$,
+\[
+ \begin{pmatrix}q&1-q\\1-q&q\end{pmatrix},
+ \qquad q=\frac{I}{(j+1)T}.
+\]
+Here the dipole acts on the electron and the frequency factor is common to the two branches.
+\end{thm}
+\begin{proof}
+In coupling $j,1,I$ to total spin $T$, the angular momentum obtained by coupling $j$ with the photon can only be $j$ or $j+1$. Coupling $j$ with $I$ first gives only $T-1$ and $T$. The squared entries of the resulting two-dimensional unitary matrix must have the stated symmetry.
+
+For the first row choose the highest weight state of the upper multiplet. It is the product of the electronic and nuclear highest weight states. In the electronic emission $j\to j$ the probability for a final electronic projection $j-1$ is $1/(j+1)$. Indeed the highest vector of spin $j$ in $V_j\otimes V_1$ is orthogonal to the once-lowered vector of spin $j+1$, whose two coefficients are proportional to $\sqrt j$ and $1$. The other possible final electronic projection $j$ forces $F=T$.
+
+In the product of the electronic state of projection $j-1$ with the nuclear highest state, the squared projection onto spin $T-1$ is $I/T$. This follows by the same lowering calculation with coefficients $\sqrt j$ and $\sqrt I$. Multiplying proves the formula.
+\end{proof}
+
+In particular the two small numbers which occur on absorption and on emission exchange roles. To see the consequence for an optical measurement we specify the linewidth and the incident flux. Let $b$ be the fraction of spontaneous decays returning directly to the chosen electronic level, and let $\Gamma$ be the total spontaneous rate of the upper state. Assume a stable lower state, no other broadening, one resolved resonance and light well below saturation. We average over initial magnetic sublevels and photon polarizations.
+
+\begin{prop}\samepage
+Let $r_F$ be the branching probability from $G$ to $F$ conditional on direct electronic return. At the centre of the line the cross section for absorption from $F$ followed by direct decay to $T\ne F$ is
+\[
+ \sigma_{F\to T}=\frac{\lambda^2}{2\pi}
+ \frac{2G+1}{2F+1} b^2 r_F r_T
+\]
+where $\lambda$ is the vacuum wavelength of the addressed component.
+\end{prop}
+\begin{proof}
+The Einstein relations for ordinary frequency give the integrated absorption cross section \cite{Dem}
+\[
+ \int \sigma_{\rm abs}(\nu)\,d\nu
+ =\frac{\lambda^2}{8\pi}\frac{2G+1}{2F+1}\Gamma b r_F
+\]
+in the narrow-line approximation. A unit-area Lorentzian of full width at half maximum $\Gamma/(2\pi)$ in Hz has peak $4/\Gamma$. Multiply by this peak and by the probability $b r_T$ of the desired decay.
+\end{proof}
+
+Applying this to the two rows of the preceding theorem proves Theorem D. For $F=8$ and $G=9$ the angular product $r_8r_9$ equals $50/51^2$ on both lines. The ratio of their weak resonant transfer cross sections, with subscripts denoting $2J'$, is
+\[
+ \frac{\sigma_{15}}{\sigma_{17}}=
+ \left(\frac{\lambda_{15}b_{15}}{\lambda_{17}b_{17}}\right)^2.
+\]
+At equal $b$ the wavelength factor alone is about $0.9965$. For $F=7$ and $G=8$ the cross section at equal $\lambda b$ would instead favour $y=15$ over $y=13$ by $(32/17)^2$, despite its much smaller conditional probability of arriving at $9$. This explains the last column of the component table. Unknown electronic branching, laser bandwidth and the velocity distribution all limit a practical ranking.
+
+\subsection*{A finite exposure}
+
+With repeated scattering the distinction between returning to the starting level and leaving the electronic line becomes important. Consider only the two components with $G=T$ in the theorem. Let $r=r_{T-1}$, so $r_T=1-r$. Assume complete remixing within the starting manifold between trials, a dark target, and permanent loss on any other electronic exit. Use the incident photon fluence $\Phi$ as the time variable and put
+\[
+ a=\frac{\lambda^2}{2\pi}\frac{2T+1}{2T-1},\qquad
+ k=a b^2 r(1-r),\qquad \ell=a b(1-b)r,\qquad w=k+\ell .
+\]
+Thus $k$ and $\ell$ are the success and loss cross sections. Absorption followed by a return to the starting state leaves the experiment unchanged.
+
+\begin{thm}\samepage
+In this weak rate model with $k>0$ the success probability from the starting manifold is
+\[
+ Y(\Phi)=\frac{k}{w}(1-e^{-w\Phi}).
+\]
+One line gives at least as high a yield as another at every positive fluence if and only if both its initial slope $k$ and its limiting yield $k/w$ are at least as large. Strictly opposite rankings by the two quantities give exactly one positive crossing.
+\end{thm}
+\begin{proof}
+The available population $x$ satisfies $x'=-wx$ with $x(0)=1$. Integrate $Y'=kx$ with $Y(0)=0$. For two lines the logarithmic derivative of their yield ratio is
+\[
+ \frac{w_1}{e^{w_1\Phi}-1}-\frac{w_2}{e^{w_2\Phi}-1}.
+\]
+The function $z/(e^z-1)$ decreases strictly for $z>0$, so the ratio is monotone, strictly so unless the two $w$'s coincide. Its limits at zero and infinity are the two ratios in the statement.
+\end{proof}
+
+For equal $b$ and equal scaled fluence $a\Phi$, the two Tb components have the same initial slope in that variable. When $0<b<1$, loss per unit scaled fluence on the $J'=17/2$ component is fifty times as large, since its $r$ is fifty times larger. The $J'=15/2$ component then wins at every positive scaled fluence. At $b=1$ the curves coincide. If atoms leaving the electronic line can be recycled, the loss law must be replaced by a return model such as that in Section 8.
+
+\section{Dark states and polarization switching}
+
+Can we actually excite every atom in $7$ and $8$? We return to the two frequencies near $433.84$ nm. The fact that both components use the same upper level is helpful for tuning. It also permits destructive interference in absorption. We will compare two experiments with exactly the same frequencies. In one the polarizations are fixed, and in the other we reverse both circular polarizations halfway through.
+
+\subsection*{What a fixed field misses}
+
+Write $V_f$ for the spin $f$ space. Retain only the resonant transitions into $G=8$ from $F=7,8$, at zero magnetic field for a stationary atom. We use the rotating wave approximation. The two frequencies are on resonance, with a fixed relative phase in the rotating frame. The coupling from the lower to the upper space, in angular frequency units, is
+\[
+ C=(A\ B):V_7\oplus V_8\longrightarrow V_8.
+\]
+We use the interaction Hamiltonian with off-diagonal blocks $\hbar C/2$ and $\hbar C^*/2$. There is no other ground evolution in this frame. In particular there is no mixing by collisions, motion, magnetic precession or laser noise. The target $9$ and the level $6$ are left alone.
+
+A dark state belongs to $\ker C$. Its orthogonal complement is called the bright space. Morris and Shore \cite{MS} reduced the coherent excitation of degenerate levels to independent pairs of states by using singular vectors. Berkeland and Boshier \cite{BB} discuss dark magnetic sublevels and how to destabilize them. Here we need both the dimension of a dark space and its weight in a given sample.
+
+\begin{prop}\samepage
+At fixed polarizations and fixed complex amplitude ratio there are at least $15$ dark states, including one entirely in the lower $V_8$. Suppose that the incident density on the two levels is
+\[
+ \rho=x\,1_{V_7}\oplus y\,1_{V_8},\qquad x=p_7/15,\quad y=p_8/17 .
+\]
+Then the total population which can ever leave these levels is at most
+\[
+ C_0=p_7+p_8-y-14\min(x,y)
+\]
+when spontaneous return to the two levels is allowed and the other exits are absorbing.
+\end{prop}
+\begin{proof}
+There are $32$ columns and $17$ rows. Also $B$ is a linear combination of the three spin matrices, since rank one occurs once in the operator space on $V_8$. For integer spin one can choose a real orthogonal representation of rotations. Its infinitesimal generators are skew symmetric. Even a complex combination is skew symmetric in that basis, hence singular in odd dimension. This gives a unit dark vector of weight $y$. Each of $14$ further orthonormal dark vectors has weight at least $\min(x,y)$.
+
+The dark projection has zero commutator with the driving Hamiltonian, even with a common time envelope. Emission only adds to its expectation, since the emission operators vanish on the ground space. The initial dark population therefore remains a lower bound at every time. This argument does not require the incident density to commute with the dark projection.
+\end{proof}
+
+For the distribution minimizing $p_9$ in the E1 graph take the unpolarized preparation, without coherence between $7$ and $8$. One has $y>x$. Thus even if all the accessible atoms reached the target the final fraction could be at most
+\[
+ p_9+C_0=p_9+\frac{16}{17}p_8+\frac{1}{15}p_7
+       =0.92194843\ldots .
+\]
+The ideal single trial in Section 10 gave $0.9837261\ldots$ on the same input. It presupposed the very excitation which fails here. The angular calculation of the populations does not by itself imply an unpolarized preparation.
+
+\subsection*{Two complementary polarizations}
+
+Here is a way out which works for a whole family of spins. Drive the two components $n-1\to n$ and $n\to n$. In each pulse both frequencies have the same circular polarization, of sign $s=\pm1$ with respect to a common axis, so $\Delta m=s$. Keep the relative phase when switching signs. Let $a,c>0$ denote the two reduced Rabi frequencies, so that a magnetic matrix element is the corresponding frequency times its Clebsch--Gordan coefficient. A constant phase has been absorbed into one lower basis.
+
+\begin{thm}\samepage
+For integer $n\geq1$ the two circular settings have orthogonal complementary bright spaces in $V_{n-1}\oplus V_n$ precisely when
+\[
+                  \frac{c^2}{a^2}=\frac{n+1}{2n-1}.
+\]
+Each bright space then has dimension $2n$. Its nonzero squared Rabi frequencies are $a^2j/(2n-1)$, once each for $1\leq j\leq 2n$.
+\end{thm}
+\begin{proof}
+At fixed magnetic projection $m$ in the lower space the only possible excited projection is $m+s$. For $|m|<n$ the two entries of this row are, by the dipole coefficients of Edmonds \cite{Edmonds},
+\[
+ v_s(m)=\left(
+ a\sqrt{\frac{(n+sm)(n+1+sm)}{2n(2n-1)}},
+ -s c\sqrt{\frac{(n-sm)(n+1+sm)}{2n(n+1)}}
+ \right).
+\]
+Distinct $m$ give disjoint columns and distinct output vectors for a given sign. The row scalar product between signs at $m$ is
+\[
+ \frac{\sqrt{(n^2-m^2)((n+1)^2-m^2)}}{2n}
+ \left(\frac{a^2}{2n-1}-\frac{c^2}{n+1}\right).
+\]
+This proves necessity and sufficiency for the interior blocks. At $m=\pm n$ only the second column exists, and just the sign $s$ with $sm=-n$ has a nonzero row. Thus every block is covered. At the stated ratio the squared row norm for a nonzero row is $a^2(n+1+sm)/(2n-1)$, including the endpoint. This proves the spectrum.
+\end{proof}
+
+For Tb the ratio is $3/5$. In the interior blocks the normalized rows simplify to
+\[
+ \frac14\left(\sqrt{8+sm},-s\sqrt{8-sm}\right).
+\]
+At $m=0$ the two pulses address the difference and the sum of the two lower vectors. For an input uniform within each level, symmetry under $m\mapsto-m$ gives a bright mass of $(p_7+p_8)/2$ for either setting alone. Keeping just one would thus give a ceiling of $0.84763868\ldots$ on the example above.
+
+The two settings must be compared in the \emph{same} rotating frame, including the free hyperfine evolution between pulses. If the second pulse has a relative phase error $\theta$, the absolute scalar product of the normalized rows becomes
+\[
+              \sqrt{1-m^2/64}\,|\sin(\theta/2)|.
+\]
+For $\theta=\pi$ the $m=0$ rows coincide up to phase and a common dark state reappears. For any other phase modulo $2\pi$ they still span at every $m$, though they need no longer be orthogonal.
+
+\subsection*{From Rabi frequencies to light intensities}
+
+The number $3/5$ concerns matrix elements. The intensity ratio must also account for the two branch strengths. Write $I_7,I_8$ for the intensities at the two frequencies. With the common frequency approximation the partial dipole strengths from the upper state are proportional to
+\[
+               r_7=\frac1{5440},\qquad r_8=\frac7{320}.
+\]
+Indeed for fixed excited projection the sum of squared Clebsch--Gordan coefficients over the lower projections and photon polarizations is one for each branch. The square of the amplitude multiplying this coefficient is proportional to the partial rate. On reversing the transition the driving field multiplies the same amplitude. Consequently
+\[
+ \frac{c^2}{a^2}=\frac{I_8r_8}{I_7r_7}=119\frac{I_8}{I_7},
+ \qquad \frac{I_7}{I_8}=\frac{595}{3}
+\]
+for the complementary pair. Equal unpolarized excitation rates would instead require $I_7/I_8=105$ by Section 10. The extra factor comes from the different populations per magnetic sublevel and the chosen ratio of matrix elements. A calibration of the Rabi frequencies would be preferable to relying on nominal optical powers.
+
+\subsection*{How long must the light be on?}
+
+A bright state can be returned coherently to its initial level without emitting. To obtain a time estimate, let $\Gamma>0$ be the total spontaneous rate of the upper level, independent of magnetic projection. Consider a square resonant pulse of length $T$ followed by complete spontaneous relaxation with the light off. We retain spontaneous emission during the pulse as well. Following the wave function approach of Dalibard, Castin and M{\o}lmer \cite{DCM}, first keep just the evolution in the absence of an emitted photon.
+
+\begin{lem}\samepage
+For a bright singular vector of Rabi frequency $\Omega$, the amplitude of returning to that vector without emission during the pulse and the wait is
+\[
+ u(x,t)=e^{-t/4}\left(\cosh\frac{zt}{4}
+                     +\frac{\sinh(zt/4)}{z}\right),\qquad
+ z^2=1-4x^2,
+\]
+where $x=\Omega/\Gamma$, $t=\Gamma T$, with the continuous value at $z=0$. For fixed $t>0$ this amplitude is positive and decreasing on $0\leq x\leq1/2$.
+\end{lem}
+\begin{proof}
+In units of $\Gamma^{-1}$ the ground and excited amplitudes satisfy
+\[
+ g'=-ix e/2,\qquad e'=-ixg/2-e/2,\qquad (g(0),e(0))=(1,0).
+\]
+The derivative of the squared norm is $-|e|^2$. During the wait the remaining excited amplitude decays to zero on the history with no photon. Hence we need only $g(t)$. Solving $g''+g'/2+x^2g/4=0$ gives the formula. Both hyperbolic terms have series with positive coefficients in $z^2$ for $t>0$, proving the last assertion.
+\end{proof}
+
+Choose $a=\sqrt{15}\,\Gamma/8$ and $c=\sqrt{3/5}\,a$. The nonzero values of $x$ for each sign are $\sqrt{j}/8$ for $j=1,\ldots,16$. On a history without a photon, a bright vector of one sign stays in the same direction and is dark for the other. The two no-emission operators are diagonal in a common basis. For every initial density of mass one in the two levels the probability of at least one photon in a pair of pulses is therefore at least
+\[
+                    \eta(t)=1-u(1/8,t)^2 .
+\]
+Equality holds for a slowest singular vector. For $t=120$ one has $\eta=0.8462950\ldots$. To check the lower bound without rounded hyperbolic functions use $z=\sqrt{15}/4$ and $u\leq(1+1/z)e^{-30(1-z)}/2$. This gives $\eta>0.8462$ and proves Theorem E.
+
+\subsection*{Which atoms come back?}
+
+Let $b$ be the direct electronic branching fraction of this $433.84$ nm line, distinct from the branching fraction of the cooling line. Count any other electronic exit as permanent loss. Each spontaneous emission has probabilities
+\[
+ \alpha=b\,\frac{133}{136},\qquad \ell=1-b,\qquad 1-d=b\,\frac3{136},
+ \qquad d=\alpha+\ell
+\]
+of reaching $9$, being lost, or remaining in $7,8$, respectively. These probabilities are independent of the excited magnetic state when the photon is unobserved, by rotation invariance. Put $h=\alpha/d$. Both success and loss are absorbing.
+
+\begin{thm}\samepage
+Let $M=p_7+p_8$ and let $P_N$ denote the target fraction after $N$ complementary pulse pairs, each pulse followed by complete relaxation. If every pair gives at least one emission with probability at least $\eta>0$ from every normalized input in the two addressed levels, then
+\[
+ p_9+hM\big[1-(1-d\eta)^N\big]\leq P_N\leq p_9+hM .
+\]
+The limit is the upper endpoint. With a fixed coupling instead, the unpolarized input of the first proposition gives at most $p_9+hC_0$ at any time after relaxation.
+\end{thm}
+\begin{proof}
+Write $D$ for the total population which has reached $9$ or been lost from the two initially addressed levels. At each emission the expected increments of success and loss have ratio $\alpha:\ell$, even conditional on the previous events. Summing gives a target gain of $hD$. This remains valid at the endpoints $b=0,1$. It proves the fixed bound since $D\leq C_0$ in that case.
+
+From any surviving input, the first photon in a pair already terminates the process with conditional probability $d$. Later photons can only increase the chance of termination. Hence the mass still available after $N$ pairs is at most $M(1-d\eta)^N$. Substitution proves the bounds and the limit.
+\end{proof}
+
+For the unpolarized $21$-photon example, $C_0/M<0.761$, whereas $d\eta>0.8275$ for $t=120$. Thus for \emph{every} $b>0$ one switched pair beats the ceiling for any fixed coherent setting in this model. Here are bounds at the same $b$ for both experiments, rounded outwards in the three finite columns. The limit is rounded to the nearest decimal shown.
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$b$ & Fixed, at most & One pair, at least & Two pairs, at least & Limit\\
+\midrule
+$1.00$ & $0.9220$ & $0.9409$ & $0.9815$ & $0.9900$\\
+$0.95$ & $0.9109$ & $0.9291$ & $0.9675$ & $0.9755$\\
+$0.90$ & $0.8999$ & $0.9173$ & $0.9535$ & $0.9610$\\
+$0.80$ & $0.8779$ & $0.8937$ & $0.9255$ & $0.9320$\\
+$0.50$ & $0.8125$ & $0.8230$ & $0.8423$ & $0.8461$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the last row almost half the initial $7,8$ population is lost even at the limit.
+
+\subsection*{Finite waits and separate pulses}
+
+The complete wait has a simple error estimate. For a wait of length $S$ put $\delta=e^{-\Gamma S}$. Compared with full relaxation the excited block retains mass at most $\delta$, with the same mass missing from the decay products. The off-diagonal ground to excited block is multiplied by $\sqrt\delta$. Before the wait its trace norm is at most $1/2$, by Cauchy--Schwarz on pure states and convexity. Thus the trace distance between the finite and complete waits, half the trace norm of the difference, is at most
+\[
+                       \delta+\sqrt\delta/2 .
+\]
+This compares both states in the same rotating frame. The bound adds over successive waits since intervening quantum channels contract trace distance. For $2$ waits of $20/\Gamma$ each, the change in any final population is below $0.000046$.
+
+If the phases cannot be controlled one can separate the two frequencies in time. First drive $7\to8'$ with linear polarization along the quantization axis, then $8\to8'$ with the two successive circular polarizations about that axis. This may require a change of beam direction. Use complete relaxation between pulses. The first squared coefficient is $(64-m^2)/120$, ranging from $1/8$ to $8/15$. On $8$ the two squared coefficients are
+\[
+              (8\mp m)(9\pm m)/144.
+\]
+At least one is positive for every $m$. Every positive value lies between $1/9$ and $1/2$. Adjust the field for each pulse so that the largest Rabi frequency equals $\Gamma/2$. Then every initial magnetic state sees at least one $x\geq1/(3\sqrt2)$. The no-emission maps are diagonal in the magnetic basis. The same proof gives a first-photon probability above $0.9990$ for the three pulses of length $120/\Gamma$ each. This sequence requires an extra pulse and separate amplitude calibrations. The comparison is at the indicated Rabi frequencies, without imposing equal total energy.
+
+\section{What could be measured?}
+
+\subsection*{A test without a cooling cycle}
+
+The switching prediction can be checked on its own. Prepare $7$ and $8$ separately, unpolarized within each manifold. Average the two results with weights $15/32$ and $17/32$ to synthesize the completely mixed input. This is equivalent to preparing the mixture, by linearity. Turn off the cooling beam during the test. Compare two pulses of the same helicity with two pulses of opposite helicities, keeping both component intensities, durations and waits unchanged. Repeat with the first helicity reversed.
+
+Measure the populations on the scale of the \emph{initial} sample, without renormalizing after loss. Put $D=1-P_7-P_8$ after the final wait. For this input the fixed-setting ceiling is $17/32$, simply by dimension, and $1/2$ for the specified circular setting. On switching, we can improve the uniform estimate of Theorem E. Each squared Rabi frequency occurs twice among the $32$ vectors of the common basis, once for each sign. The probability of at least one emission, with complete waits, is exactly
+\[
+ \bar\eta=1-\frac1{16}\sum_{j=1}^{16}u(\sqrt j/8,120)^2
+            =0.98879166\ldots .
+\]
+Thus $D\geq d\bar\eta\geq(133/136)\bar\eta$. In particular $D>0.9669$ even after subtracting $0.000046$ for the two waits of $20$ lifetimes. To check the rounding, for $z=\sqrt{1-j/16}>0$ bound $u^2$ above by
+\[
+ \frac{(1+1/z)^2}{4}\left(\sum_{k=0}^{20}\frac{[60(1-z)]^k}{k!}\right)^{-1}.
+\]
+For $z=0$ use $31^2$ in place of the prefactor. Rounding $z$ down to eight places in the prefactor and up in the sum gives $\bar\eta>0.98879$. This test assumes isolated components, phase control and absorbing exits. Measuring $P_9$ separately is essential since loss alone also increases $D$.
+
+In the complete-wait model the ratio $h=P_9/D$, when $D>0$, should agree for both runs. Indeed $h=133b/(136-3b)$, so
+\[
+                      b=\frac{136h}{133+3h}.
+\]
+Thus two population measurements can test the model and estimate its direct fraction. A discrepancy between settings would be a reason to check for additional excitation channels, recycling during the wait and losses unrelated to photon scattering. A scan of the relative phase through $\pi$ gives a further check on the coherent mechanism.
+
+\subsection*{A phase scan}
+
+There is a second test that needs no absolute intensity calibration. Keep the pulses fixed and change the phase of the $8$ frequency by $\theta$ in the second pulse only. Let spontaneous decay distinguish the final $F$ levels, summing over the unobserved photon polarizations. The shape of the signal follows from symmetry.
+
+\begin{prop}\samepage
+For the two resonant circular pulses on the completely mixed input, with arbitrary pulse lengths and waits, any final level population $Y$ satisfies
+\[
+ Y(\theta)=\frac{Y(0)+Y(\pi)}2+
+            \frac{Y(0)-Y(\pi)}2\cos\theta
+\]
+when decays distinguish the final $F$ and the two fields have constant relative phase within each pulse and real couplings at $\theta=0$ in a common magnetic basis.
+\end{prop}
+\begin{proof}
+Rephase $V_8$ in the ground space by a scalar of modulus one. This conjugates the second drive to the zero-phase drive. Each decay operator into that level acquires at most a scalar phase, which cancels in the density matrix evolution. The population observable is unchanged. We can therefore move the phase to the input density of the second pulse. Only its off-diagonal blocks between this space and its complement change, with factors $e^{\pm i\theta}$. Linearity gives a constant and a first harmonic.
+
+For the absence of a sine term, multiply the excited basis vectors by $i$. The resonant Hamiltonian at zero phase is then purely imaginary and the decay matrices are real up to phases. The evolution preserves real densities. The imaginary part of the rephased density contributes zero to a real diagonal readout, proving the formula.
+\end{proof}
+
+For a numerical example we evolve the $32$ addressed and $17$ excited states, accumulating target and loss separately. In units $\Gamma=1$, with $H$ the coupling Hamiltonian divided by $\hbar$ and $Q$ the excited projection, we use
+\[
+ \dot\rho=-i[H,\rho]-\tfrac12(Q\rho+\rho Q)
+              +b\sum_{F=7,8}r_F\sum_{q=-1}^1 J_{Fq}\rho J_{Fq}^* .
+\]
+Here $J_{Fq}$ sends excited projection $m+q$ to $|F,m\rangle$ with coefficient $\langle Fm,1q\mid 8,m+q\rangle$. The target and loss counters have derivatives $\alpha\,\mathrm{Tr}(Q\rho)$ and $\ell\,\mathrm{Tr}(Q\rho)$. We apply the matrix exponential to the initial density $1/32$ on the lower space, with the two pulses of Theorem E and waits of $20$ lifetimes. The signs in the table give the successive helicities.
+
+\begin{center}
+\begin{tabular}{ccrrrr}
+\toprule
+$b$ & Quantity & $++$ & $+-$, $0$ & $+-$, $\pi/2$ & $+-$, $\pi$\\
+\midrule
+$1.0$ & $D$ & $0.4933$ & $0.9825$ & $0.8169$ & $0.6513$\\
+$0.9$ & $D$ & $0.4939$ & $0.9831$ & $0.8175$ & $0.6519$\\
+$0.9$ & $P_9$ & $0.4435$ & $0.8828$ & $0.7341$ & $0.5854$\\
+$0.5$ & $D$ & $0.4963$ & $0.9857$ & $0.8200$ & $0.6543$\\
+$0.5$ & $P_9$ & $0.2454$ & $0.4873$ & $0.4054$ & $0.3235$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The $++$ control uses zero phase change. The three $+-$ columns give the imposed phase changes. At $b=0.5$ nearly complete depletion coexists with a target yield below one half.
+
+\subsection*{Optical scales and unwanted absorption}
+
+Hancox \cite[Table 2.3]{Thesis} lists $A=0.74\cdot10^8\,{\rm s}^{-1}$ for the probe line. Using this as a trial $\Gamma$ gives $1.62\,\mu{\rm s}$ per pulse, $3.78\,\mu{\rm s}$ for a pair including both waits, and a natural full width of $11.78$ MHz. A line rate need not equal the total decay rate. Both $\Gamma$ and the Rabi frequencies call for calibration.
+
+In particular, applying the resonant calculation to a whole thermal cloud would be risky. For a Maxwell distribution at the $0.8$ K of the trapped spectrum, the axial velocity spread $\sqrt{k_B T/(159\,{\rm u})}$ is $6.47$ m/s. Dividing by the wavelength gives an rms Doppler shift of $14.9$ MHz, or a full width at half maximum of $35.1$ MHz. For co-propagating beams the differential rms shift is only $6.47\cdot(5.22439\,{\rm GHz})/c\simeq113$ Hz. This protects the relative phase while leaving substantial common detuning. The resonant test needs a cold or velocity-selected sample and control of the magnetic field.
+
+Other components could respond to the stronger field. Here are the offsets in MHz from the electronic centroid using Section 10. Blank entries are forbidden.
+
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule
+$F$ & $G=5$ & $G=6$ & $G=7$ & $G=8$\\
+\midrule
+$6$ & $700.18$ & $4251.30$ & $8928.03$ & \\
+$7$ & & $404.63$ & $5081.36$ & $11130.03$\\
+$8$ & & & $-143.03$ & $5905.65$\\
+$9$ & & & & $-1027.73$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, the frequency addressing $8$ lies only $824.29$ MHz from the $7\to7'$ component. One must take account of the starting level and the strength of the unwanted component as well as the distance.
+
+As a diagnostic take a weak, unpolarized Lorentzian response $L(d)=1/(1+4d^2/W^2)$ of full width $W$ in MHz. For each frequency by itself the ratio of unintended to intended absorption from its own lower level is
+\[
+ \begin{split}
+ R_7&=4200\left[\frac{3536}{3675}L(10725.40)
+                         +\frac{221}{5880}L(6048.68)\right],\\
+ R_8&=39 L(6048.68).
+ \end{split}
+\]
+With both frequencies present let $R_9$ compare absorption per atom already in $9$ to the resonant absorption per atom in $8$ by its own field. At the intensity ratio for complementary polarizations this gives
+\[
+ R_9=40\left[\frac{595}{3}L(12157.76)+L(6933.38)\right].
+\]
+The following values use unrounded frequencies. The middle width is the illustrative natural width above.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$W$ (MHz) & $R_7$ & $R_8$ & $R_9$\\
+\midrule
+$5$ & $0.000247$ & $0.0000067$ & $0.000341$\\
+$11.78$ & $0.001368$ & $0.0000370$ & $0.001890$\\
+$50$ & $0.024653$ & $0.0006662$ & $0.034065$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These ratios concern initial rates. They give no error bound on a coherent pulse. Even a small scattering rate from $9$ can accumulate, and the light shifts of $7$ and $8$ can spoil two-photon resonance before appreciable scattering is seen. A control prepared in $9$ and a scan of the difference frequency at operating power would address these effects. The ionization work of Gadelshin et al.\ \cite{Gad} used laser widths of order $3$--$5$ GHz. It establishes access to these electronic levels, leaving selective repumping to be tested.
+
+\subsection*{Does the cooling light suffice?}
+
+A separate repumper may be unnecessary. As Youn et al.\ \cite{Dy} discuss for dysprosium, the cooling light can itself drive another component if the frequencies are sufficiently close.
+
+Holmium gives a particularly close comparison. The trap of Miao et al.\ \cite{Ho} uses the same $J=15/2$ to $J'=17/2$ change, now with $I=7/2$. The highest component is $11\to12$. As an angular check, change $I$ in the matrices of Section 2 and repeat the six three-photon products, starting at $12$ and reading the entry at $11$. The extremes are
+\[
+  \frac{8851}{9537}\simeq0.9281,\qquad
+  \frac{23203}{23826}\simeq0.9739.
+\]
+These are angular possibilities, without imposing any Ho level catalogue. The calculation now allows tensor ranks up to seven.
+
+With cooling and slowing light present, adding a repumper changed the number of trapped Ho atoms by less than $1\%$. In the model of Miao et al.\ at detuning $-2\gamma$, off-resonant Raman scattering removes atoms from $11$ at about $80$ per second, whereas the cooling light can return them from $10$ at about $8\cdot10^5$ per second. This illustrates the importance of absorption in interpreting a branching fraction.
+
+For a first test in Tb let $\Delta_g$ be the ground $9$ minus $8$ splitting in frequency units, approximately $6933.4$ MHz, and let $\Delta_e$ be the signed upper $10$ minus $9$ splitting. Write $\Delta_L$ for the laser frequency minus the $9\to10$ resonance. Then the detunings for $9\to9'$ and $8\to9'$ are
+\[
+ \Delta_L+\Delta_e,\qquad \Delta_L+\Delta_e-\Delta_g.
+\]
+A prime here denotes an excited level. In weak light, keep just these two components with a common Lorentzian full width $W$ in ordinary frequency units. For unpolarized atoms with polarization averaging, neglecting the wavelength difference, the ratio of rates per atom is
+\[
+ \frac{k_{8\to9}}{k_{9\to8}}
+ =\frac{19}{17}\,
+  \frac{1+4(\Delta_L+\Delta_e)^2/W^2}{1+4(\Delta_L+\Delta_e-\Delta_g)^2/W^2}.
+\]
+Indeed the two direct transfer cross sections contain the same product of partial branches, in reverse order. Only the initial degeneracy and the line profile remain in the ratio.
+
+For scale, the \emph{calculated} constants $A=758$, $B=1386$ MHz in \cite[Table 3]{E} give $\Delta_e=10A+10B/17\simeq8395$ MHz, hence $\Delta_e-\Delta_g\simeq1462$ MHz. This would give a ratio near $37$ for $|\Delta_L|,W\ll1462$ MHz. This example is sensitive to the difference of the two splittings. Stefa\'nska et al.\ \cite{Tb} mention a determination of the upper constants from a Fourier-transform spectrum awaiting laser verification. We do not identify it with these calculated values.
+
+Other levels, particularly $8'$, and polarization can change this comparison. A measurement of both absolute transfer rates with the cooling light alone would test the need for extra light.
+
+\subsection*{Three measurements of the return}
+
+Three additional measurements would connect the single-atom calculation to the number of atoms in a trap.
+
+\begin{question}\samepage
+For excitation at $F'=10$, what is the total probability $\beta$ of an electronic detour, and how is it divided among first destinations with $2J=15,17,19$?
+\end{question}
+
+This would test the electronic estimates in \cite{Tb}. The total fixes uninterrupted cycling for independent excitations. If the three groups have fractions $a,b,c$ among \emph{three-photon returns}, their sharp lower bound for $p_9$ becomes
+\[
+ a\frac{14173}{14739}+b\frac{270395}{280041}+c\frac{108943}{110466}.
+\]
+This follows by taking the smallest entry separately in each group in Section 2. First-branch fractions can be used as $a,b,c$ only after correcting for the probabilities of completing a three-photon return in each group.
+
+Without a photon count we can still fix the first destination. Here are the conditional extrema over completed indirect paths from the recursion of Section 5 with restricted first edge.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+First energy ($\mathrm{cm}^{-1}$) & $2J$ & Sequences & Minimum $p_9$ & Maximum $p_9$\\
+\midrule
+$15098.95$ & $15$ & $30$ & $0.821710$ & $0.982798$\\
+$15798.64$ & $17$ & $181$ & $0.770748$ & $0.969548$\\
+$17401.22$ & $19$ & $804$ & $0.739836$ & $0.986213$\\
+$22838.79$ & $15$ & $10681$ & $0.705270$ & $0.982798$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Even at fixed spin the energy matters. If a fraction $r$ of accepted indirect returns went through the first row, the lower bound would improve by at least $0.1164r$. The code covers all $28$ first destinations.
+
+\begin{question}\samepage
+Given a detour, what fraction reaches the ground electronic level in the accepted region by a time $T$? How does that fraction change when the magnetic gradient is varied?
+\end{question}
+
+This gives $H([0,T])$ in Section 8. At fixed $\beta$ any two settings with the same $\rho p$ give identical cycle counts. Counting electronic returns across the ground manifold would help separate the two factors.
+
+\begin{question}\samepage
+After a single excitation and a variable wait, what are the populations of $F=6,7,8,9$? Can this measurement be made before the cooling field has redistributed them?
+\end{question}
+
+A calibrated readout after a short and a long wait would test whether the number of emissions correlates with the delay. One slow decay can dominate a short cascade. The $F=6$ test constrains the mixture under the E1 assumptions even without photon counts.
+
+Thus the cascade bounds and the switching test address separate steps of the experiment. The second can be tested on a prepared sample before a Tb cooling cycle is established. Predicting how many atoms stay trapped will also require electronic branching, magnetic confinement and laser dynamics.
+
+\medskip
+\noindent\textit{Reproducibility.} The archive contains the catalogue \texttt{tb.csv} and the Python scripts \texttt{check.py}, \texttt{extra.py}, \texttt{switch.py} and \texttt{pulses.py}. These check the cascade extrema, the polarization matrices and the bounds, and reproduce the numerical examples with SymPy, NumPy and SciPy.
+
+\phantomsection\addcontentsline{toc}{section}{References}
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\interlinepenalty=10000
+
+\bibitem{ARS} T. Aschieri, B. Ruba and J.P. Solovej, $SU(2)$-equivariant quantum channels: semiclassical analysis, \emph{Comm. Math. Phys.} \textbf{405} (2024), 298.
+
+\bibitem{BB} D.J. Berkeland and M.G. Boshier, Destabilization of dark states and optical spectroscopy in Zeeman-degenerate atomic systems, \emph{Phys. Rev. A} \textbf{65} (2002), 033413.
+
+\bibitem{Childs} W.J. Childs, Hyperfine structure of many atomic levels of $^{159}\mathrm{Tb}$ and the $^{159}\mathrm{Tb}$ nuclear electric-quadrupole moment, \emph{Phys. Rev. A} \textbf{2} (1970), 316--336.
+
+\bibitem{Cong} J.G. Congleton, Hyperfine populations prior to muon capture, \emph{Phys. Rev. A} \textbf{48} (1993), R12--R14.
+
+\bibitem{DCM} J. Dalibard, Y. Castin and K. M{\o}lmer, Wave-function approach to dissipative processes in quantum optics, \emph{Phys. Rev. Lett.} \textbf{68} (1992), 580--583.
+
+\bibitem{Dem} W. Demtr\"oder, \emph{Laser Spectroscopy 1: Basic Principles}, 5th ed., Springer (2014).
+
+\bibitem{Edmonds} A.R. Edmonds, \emph{Angular Momentum in Quantum Mechanics}, Princeton University Press (1957).
+
+\bibitem{E} M. Elantkowska, J. Ruczkowski, A. Sikorski and J. Dembczy\'nski, Construction of the energy matrix for complex atoms. Part VIII: Hyperfine structure HPC calculations for terbium atom, \emph{Eur. Phys. J. Plus} \textbf{132} (2017), 455.
+
+\bibitem{FK} S.N. Filippov and K.V. Kuzhamuratova, Quantum informational properties of the Landau--Streater channel, \emph{J. Math. Phys.} \textbf{60} (2019), 042202.
+
+\bibitem{Gad} V.M. Gadelshin, R. Formento Cavaier, F. Haddad, R. Heinke, T. Stora, D. Studer, F. Weber and K. Wendt, Terbium medical radioisotope production: laser resonance ionization scheme development, \emph{Front. Med.} \textbf{8} (2021), 727557.
+
+\bibitem{Thesis} C.I. Hancox, \emph{Magnetic trapping of transition-metal and rare-earth atoms using buffer-gas loading}, Ph.D. thesis, Harvard University (2005).
+
+\bibitem{Hancox} C.I. Hancox, S.C. Doret, M.T. Hummon, L. Luo and J.M. Doyle, Magnetic trapping of rare-earth atoms at millikelvin temperatures, \emph{Nature} \textbf{431} (2004), 281--284.
+
+\bibitem{K} S.G. Karshenboim, A.Yu. Nevsky, E.J. Angstmann, V.A. Dzuba and V.V. Flambaum, A new option for a search for $\alpha$ variation: narrow transitions with enhanced sensitivity, arXiv:physics/0511180v1 (2005).
+
+\bibitem{NIST} A. Kramida, Yu. Ralchenko, J. Reader and NIST ASD Team, \emph{NIST Atomic Spectra Database}, version 5.12, Tb I energy levels, National Institute of Standards and Technology (2024), \url{https://physics.nist.gov/asd}.
+
+\bibitem{Marsh} H. Marshak, Nuclear orientation thermometry, \emph{J. Res. Natl. Bur. Stand.} \textbf{88} (1983), 175--217.
+
+\bibitem{MW} W.C. Martin and W.L. Wiese, Atomic spectroscopy, in G.W.F. Drake (ed.), \emph{Atomic, Molecular, and Optical Physics Handbook}, AIP Press (1996), Chapter 10.
+
+\bibitem{Er} J.J. McClelland and J.L. Hanssen, Laser cooling without repumping: a magneto-optical trap for erbium atoms, \emph{Phys. Rev. Lett.} \textbf{96} (2006), 143005.
+
+\bibitem{Ho} J. Miao, J. Hostetter, G. Stratis and M. Saffman, Magneto-optical trapping of holmium atoms, \emph{Phys. Rev. A} \textbf{89} (2014), 041401(R).
+
+\bibitem{Co} S. Mieloch, M. Klempka, J. Ruczkowski, A. Krzykowski, B. Furmann, M. Elantkowska, P. G{\l}owacki, J. Sobkowski, G. Szawio{\l}a and D. Stefa\'nska, Exploring the feasibility of laser cooling of atomic cobalt, \emph{J. Quant. Spectrosc. Radiat. Transfer} \textbf{364} (2026), 110078.
+
+\bibitem{MS} J.R. Morris and B.W. Shore, Reduction of degenerate two-level excitation to independent two-state systems, \emph{Phys. Rev. A} \textbf{27} (1983), 906--912.
+
+\bibitem{Hand} National Institute of Standards and Technology, \emph{Handbook of Basic Atomic Spectroscopic Data}, Atomic data and persistent lines of neutral terbium, \url{https://physics.nist.gov/PhysRefData/Handbook/Tables/terbiumtable3.htm}.
+
+\bibitem{DLMF} National Institute of Standards and Technology, \emph{Digital Library of Mathematical Functions}, Chapter 34, $3j,6j,9j$ symbols, \url{https://dlmf.nist.gov/34}.
+
+\bibitem{Tb} D. Stefa\'nska, S. Mieloch, J. Ruczkowski, M. Klempka, B. Furmann, M. Elantkowska and P. G{\l}owacki, Search for the laser-cooling schemes in the terbium atom, \emph{J. Quant. Spectrosc. Radiat. Transfer} \textbf{335} (2025), 109375.
+
+\bibitem{Wang} Y. Wang, H. Ma, M. Liu, X. Li, J. Wei and Z. Dai, Hyperfine structure measurements for neutral and singly ionized terbium by Fourier-transform spectroscopy, \emph{J. Anal. At. Spectrom.} \textbf{39} (2024), 169--177.
+
+\bibitem{Dy} S.H. Youn, M. Lu, U. Ray and B.L. Lev, Dysprosium magneto-optical traps, \emph{Phys. Rev. A} \textbf{82} (2010), 043425.
+\end{thebibliography}
+\end{document}
